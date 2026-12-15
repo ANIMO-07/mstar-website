@@ -81,6 +81,19 @@ Fonts are DM Sans (everything) and Archivo (nav "Join Us"/Search and the small c
 loaded from Google Fonts in each page's `<head>`. To re-theme, change the tokens first; only a few
 component rules (dark header, buttons, footer, strip) use colours directly.
 
+### Dark mode
+
+The footer has a light/dark toggle (left of Privacy / Sitemap). The dark theme (Figma "Final Page
+Dark") is only a second set of the same colour variables: `:root[data-theme="dark"]` in
+`assets/css/base.css` overrides the tokens, and components keep using them (cards use `--surface`,
+"navy" text uses `--ink`, and so on). Never hard-code `#fff` for a card or `--navy` for text: use the
+tokens, or the dark theme will miss it.
+
+`assets/js/theme.js` (loaded in `<head>`, so there is no flash) sets `data-theme="dark"` on `<html>`
+and remembers the choice in `localStorage`. The default is light. Dark-only values worth knowing:
+the Greater Than Us strip is `--gtu-bg` (`#7A1411` in light, `#803A2A` in dark) and terracotta
+accents become `#EE8264`.
+
 ### Anchor links (`page.html#section`)
 
 The mobile copy of an id carries a `-m` suffix (`id="publications"` on desktop,

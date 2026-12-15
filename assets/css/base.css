@@ -18,8 +18,54 @@
   --g700: #1b2547; /* secondary text, eyebrows */
   --g900: #0b1530; /* primary text */
 
+  /* surfaces and states used by components (see the dark block below for their dark values) */
+  --surface: #fff; /* cards, boxes, form fields */
+  --tint: #e8ecf5; /* light blue chips / highlighted calendar cells */
+  --ink: #0b1b3a; /* text that is "navy" in the light theme */
+  --strip: var(--blue); /* announcement bar above the navbar */
+  --on-accent: #fff; /* text on terracotta buttons */
+  --gtu-bg: var(--accent); /* Greater Than Us strip */
+  --accent-soft: #e4c8c7; /* inactive carousel dots */
+  --on-dark-muted: #cfd5e4; /* secondary text on the always-dark bands (same in both themes) */
+  --search-bg: #111a33;
+  --ok-bg: #e6f4ea;
+  --ok: #1e6b34;
+
   /* horizontal page gutter: 32px on small screens, grows so content never exceeds 1200px */
   --px: max(32px, calc((100% - 1200px) / 2));
+}
+
+/* --------------------------------------------------------------------------
+   Dark theme (Figma "Final Page Dark"). Toggled by the button in the footer;
+   assets/js/theme.js sets data-theme="dark" on <html> and remembers the choice.
+   Only tokens change here: components keep using the same variables.
+   -------------------------------------------------------------------------- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --navy: #060c22; /* navbar + footer */
+  --blue: #3662e3;
+  --strip: #2a4dd0;
+  --heading: #5d8af7;
+  --accent: #ee8264;
+  --on-accent: #180b07;
+  --gtu-bg: #803a2a;
+  --accent-soft: #5c3a3a;
+
+  --g50: #0b0f1e; /* page background */
+  --g100: #0f1527; /* alternate sections */
+  --g200: #27304b;
+  --g300: #36415d;
+  --g500: #a5adc0;
+  --g700: #c9d0e2;
+  --g900: #eff2fa;
+
+  --surface: #161c31;
+  --tint: #1c2745;
+  --ink: #eff2fa;
+  --search-bg: #0e1425;
+  --ok-bg: #12301e;
+  --ok: #7fd6a0;
 }
 
 * {

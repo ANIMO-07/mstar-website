@@ -13,8 +13,8 @@
 }
 
 /* background */
-.bg-fff {
-  background: #fff !important;
+.bg-surface {
+  background: var(--surface) !important;
 }
 .bg-g100 {
   background: var(--g100) !important;
@@ -37,8 +37,8 @@
 }
 
 /* border-color */
-.bc-navy {
-  border-color: var(--navy) !important;
+.bc-ink {
+  border-color: var(--ink) !important;
 }
 
 /* border-radius */
@@ -72,8 +72,8 @@
 }
 
 /* color */
-.text-navy {
-  color: var(--navy) !important;
+.text-ink {
+  color: var(--ink) !important;
 }
 .text-g500 {
   color: var(--g500) !important;

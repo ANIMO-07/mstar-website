@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="assets/css/desktop.css" />
     <link rel="stylesheet" href="assets/css/mobile.css" />
     <link rel="stylesheet" href="assets/css/utilities.css" />
+    <script src="assets/js/theme.js"></script>
   </head>
   <body class="page-404">
     <!-- ============ Desktop layout (shown above 1023px) ============ -->
@@ -23,14 +24,14 @@
         class="d-flex dir-column items-center text-center gap-20"
         style="
           padding: 120px var(--px) 140px;
-          background: #f9fafb;
-          border-bottom: 1px solid #e5e7eb;
+          background: var(--g50);
+          border-bottom: 1px solid var(--g200);
         "
       >
         <span class="eyebrow">Error 404</span>
-        <h1 class="fw-700 text-navy" style="font-size: 96px; line-height: 1">404</h1>
-        <h2 class="text-navy" style="font-size: 36px">Page not found</h2>
-        <p class="fs-18" style="color: #374151; max-width: 560px">
+        <h1 class="fw-700 text-ink" style="font-size: 96px; line-height: 1">404</h1>
+        <h2 class="text-ink" style="font-size: 36px">Page not found</h2>
+        <p class="fs-18" style="color: var(--g700); max-width: 560px">
           This page doesn’t exist yet, or has moved. This is a layout preview, so many links point
           here until their pages are built.
         </p>
@@ -54,11 +55,15 @@
 
       <main
         class="d-flex dir-column items-center text-center gap-14"
-        style="padding: 56px 20px 72px; background: #f9fafb; border-bottom: 1px solid #e5e7eb"
+        style="
+          padding: 56px 20px 72px;
+          background: var(--g50);
+          border-bottom: 1px solid var(--g200);
+        "
       >
         <span class="eyebrow">Error 404</span>
         <h1 style="font-size: 72px; line-height: 1">404</h1>
-        <h2 class="fs-24 text-navy">Page not found</h2>
+        <h2 class="fs-24 text-ink">Page not found</h2>
         <p class="lead fs-15">
           This page doesn’t exist yet, or has moved. This is a layout preview, so many links point
           here until their pages are built.
