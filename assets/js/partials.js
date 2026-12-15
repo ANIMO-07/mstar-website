@@ -22,7 +22,7 @@ window.PARTIALS = {
   <a class="brand" href="index.html">
     <img class="brand__iitk" src="assets/img/iitk_logo.png" alt="IIT Kanpur" />
     <span class="brand__divider"></span>
-    <div class="logo">Logo</div>
+    <img class="brand__mstar" src="assets/img/mstar_logo.png" alt="MSTAR" />
     <div>
       <small>
         Millennium school of
@@ -51,7 +51,7 @@ window.PARTIALS = {
   <div class="top">
     <div class="b">
       <a class="bl" href="index.html">
-        <div class="lg">Logo</div>
+        <img class="mfoot__logo" src="assets/img/mstar_logo.png" alt="MSTAR" />
         <div>
           <small>
             Millennium school of
@@ -117,7 +117,7 @@ window.PARTIALS = {
   <a class="brand" href="index.html">
     <img class="brand__iitk" src="assets/img/iitk_logo.png" alt="IIT Kanpur" />
     <span class="brand__divider"></span>
-    <div class="logo">Logo</div>
+    <img class="brand__mstar" src="assets/img/mstar_logo.png" alt="MSTAR" />
     <div>
       <small>
         Millennium school of
@@ -150,7 +150,7 @@ window.PARTIALS = {
 <!-- Mobile footer (accordion links). Included on every page by assets/js/include.js. -->
 <footer class="mfoot">
   <a class="bl" href="index.html">
-    <div class="lg">Logo</div>
+    <img class="mfoot__logo" src="assets/img/mstar_logo.png" alt="MSTAR" />
     <div>
       <small>
         Millennium school of

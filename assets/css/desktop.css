@@ -2,9 +2,9 @@
 
 /* ==== Page shell ==== */
 .dv.pg {
-  font-family: Inter, system-ui, sans-serif;
+  font-family: "DM Sans", system-ui, sans-serif;
   color: var(--g900);
-  background: #fff;
+  background: var(--g50);
   width: 100%;
   margin: 0 auto;
   font-size: 16px;
@@ -40,32 +40,40 @@
 /* ==== Typography ==== */
 .dv .eyebrow {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.08em;
-  color: var(--g500);
+  color: var(--g700);
   text-transform: uppercase;
 }
 .dv .dark .eyebrow {
   color: var(--g300);
 }
+.dv .dark h2,
+.dv .conv h2 {
+  color: #fff;
+}
 .dv h1 {
   font-size: 52px;
   line-height: 1.15;
-  font-weight: 700;
+  font-weight: 500;
 }
 .dv h2 {
   font-size: 36px;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.15;
+  color: var(--heading);
 }
 .dv h3 {
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 700;
 }
 .dv .link {
   font-size: 15px;
-  font-weight: 600;
-  color: var(--navy);
+  font-weight: 700;
+  color: var(--g900);
+}
+.dv .link-accent {
+  color: var(--accent);
 }
 .dv .muted {
   color: var(--g500);
@@ -96,16 +104,17 @@
 .dv .btn {
   display: inline-block;
   padding: 14px 24px;
-  border-radius: 6px;
-  font-weight: 600;
-  font-size: 15px;
-  background: var(--navy);
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 16px;
+  background: var(--blue);
   color: #fff;
-  border: 1px solid var(--navy);
+  border: 1px solid var(--blue);
 }
 .dv .btn.sec2 {
   background: transparent;
-  color: var(--navy);
+  color: var(--g900);
+  border-color: var(--g900);
 }
 .dv .btn.light {
   background: #fff;
@@ -114,7 +123,7 @@
 }
 /* ==== Header (partials/header-desktop.html) ==== */
 .dv .ann {
-  background: var(--navy);
+  background: var(--blue);
   color: #fff;
   padding: 12px var(--px);
   display: flex;
@@ -132,11 +141,11 @@
   justify-content: space-between;
   align-items: center;
   padding: 18px var(--px);
-  border-bottom: 1px solid var(--g200);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   position: sticky;
   top: 44px;
   z-index: 50;
-  background: #fff;
+  background: var(--navy);
 }
 .dv .brand {
   display: flex;
@@ -148,29 +157,25 @@
   height: 52px;
   flex: none;
   display: block;
+  background: #fff;
+  border-radius: 50%;
 }
 .dv .brand__divider {
   width: 1px;
   height: 52px;
-  background: var(--g300);
+  background: rgba(255, 255, 255, 0.35);
   flex: none;
 }
-.dv .logo {
-  width: 52px;
+.dv .brand__mstar {
   height: 52px;
+  width: auto;
   flex: none;
-  border-radius: 50%;
-  background: var(--g300);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 11px;
-  color: var(--g700);
+  display: block;
 }
 .dv .brand small {
   font-size: 14px;
-  font-weight: 700;
-  color: var(--navy);
+  font-weight: 600;
+  color: #a1a1a1;
   line-height: 1.25;
 }
 .dv .nav {
@@ -178,31 +183,40 @@
   gap: 36px;
   align-items: center;
   font-weight: 500;
+  color: #fff;
 }
 .dv .nav .on {
-  color: var(--navy);
+  color: #fff;
   font-weight: 700;
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 8px;
 }
 .dv .nav .btn {
-  padding: 10px 20px;
+  padding: 10px 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  color: #fff;
+  font-family: Archivo, "DM Sans", system-ui, sans-serif;
 }
 .dv .search {
-  border: 1px solid var(--g300);
-  border-radius: 20px;
+  border: 1px solid #535050;
+  border-radius: 10px;
   padding: 9px 14px;
-  font-size: 14px;
+  font-size: 16px;
   display: flex;
   gap: 8px;
   align-items: center;
-  color: var(--g700);
+  color: #8e8e8e;
+  background: #111a33;
+  min-width: 180px;
+  font-family: Archivo, "DM Sans", system-ui, sans-serif;
 }
 .dv .search i {
   width: 14px;
   height: 14px;
-  border: 2px solid var(--g700);
+  border: 2px solid #fff;
   border-radius: 50%;
 }
 /* ==== Banners and page intros ==== */
@@ -293,10 +307,15 @@
   flex-direction: column;
   gap: 14px;
 }
+.dv .card .eyebrow {
+  color: var(--accent);
+  font-family: Archivo, "DM Sans", system-ui, sans-serif;
+  font-weight: 700;
+}
 .dv .box {
   background: #fff;
   border: 1px solid var(--g200);
-  border-radius: 8px;
+  border-radius: 12px;
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -413,6 +432,10 @@
   padding: 18px 0;
   border-top: 1px solid var(--g200);
 }
+.dv .ev .muted,
+.dv .es-t .muted {
+  color: var(--accent);
+}
 .dv .ev:last-child {
   border-bottom: 1px solid var(--g200);
 }
@@ -484,7 +507,7 @@
   align-items: center;
   background: #fff;
   border: 1px solid var(--g200);
-  border-radius: 8px;
+  border-radius: 10px;
   padding: 20px;
 }
 .dv .tile .img {
@@ -631,14 +654,14 @@
 }
 /* ==== Greater Than Us strip ==== */
 .dv .gtu {
-  background: #b4533a;
+  background: var(--accent);
   color: #fff;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 48px;
   padding: 14px var(--px);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: "DM Sans", system-ui, sans-serif;
 }
 .dv .gtu .t {
   display: flex;
@@ -647,15 +670,16 @@
   gap: 20px;
 }
 .dv .gtu .t span {
-  font-size: 14px;
-  color: #fbe9e2;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
 }
 .dv .gtu .btn2 {
   display: inline-block;
   padding: 9px 18px;
-  border-radius: 6px;
+  border-radius: 10px;
   background: #fff;
-  color: #7a2e1c;
+  color: #000;
   font-weight: 700;
   font-size: 15px;
   white-space: nowrap;
@@ -913,9 +937,9 @@
   background: #fff;
 }
 .dv .pills a.on {
-  background: var(--navy);
+  background: var(--blue);
   color: #fff;
-  border-color: var(--navy);
+  border-color: var(--blue);
 }
 .dv .persona {
   display: flex;
@@ -1100,7 +1124,7 @@
   display: flex;
   flex-direction: column;
   gap: 28px;
-  font-family: Inter, system-ui, sans-serif;
+  font-family: "DM Sans", system-ui, sans-serif;
 }
 .dv .ip .h {
   display: flex;
@@ -1110,7 +1134,7 @@
 .dv .ip h2 {
   font-size: 28px;
   font-weight: 700;
-  color: #111827;
+  color: var(--heading);
 }
 .dv .ip .ar {
   display: flex;
@@ -1119,13 +1143,13 @@
 .dv .ip .ar span {
   width: 36px;
   height: 36px;
-  border: 1px solid #d1d5db;
+  border: 1px solid var(--accent);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 16px;
-  color: #374151;
+  color: var(--accent);
 }
 .dv .ip .track {
   display: flex;
@@ -1135,12 +1159,12 @@
   flex: 1;
   height: 84px;
   background: #fff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid var(--g200);
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #6b7280;
+  color: var(--g500);
   font-size: 13px;
   font-weight: 500;
 }
@@ -1153,10 +1177,10 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #d1d5db;
+  background: #e4c8c7;
 }
 .dv .ip .dots i:first-child {
-  background: #0b1b3a;
+  background: var(--accent);
 }
 /* ==== School: Join Us ==== */
 .dv .joinus {
@@ -1170,11 +1194,22 @@
   width: 100%;
   margin-top: 16px;
 }
+.dv .join .btn.sec2,
+.dv .joinus .btn.sec2 {
+  background: #fff;
+  color: var(--g900);
+  border: 2px solid var(--accent);
+}
+.dv .join .btn,
+.dv .joinus .btn {
+  background: var(--accent);
+  border-color: var(--accent);
+}
 .dv .mfoot {
   background: #0b1b3a;
   color: #fff;
   padding: 64px var(--px) 28px;
-  font-family: Inter, system-ui, sans-serif;
+  font-family: "DM Sans", system-ui, sans-serif;
 }
 .dv .mfoot .top {
   display: flex;
@@ -1193,18 +1228,11 @@
   gap: 12px;
   align-items: center;
 }
-.dv .mfoot .lg {
-  width: 52px;
+.dv .mfoot__logo {
   height: 52px;
+  width: auto;
   flex: none;
-  aspect-ratio: 1/1;
-  border-radius: 50%;
-  background: #374151;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 11px;
-  color: #d1d5db;
+  display: block;
 }
 .dv .mfoot small {
   font-size: 16px;
@@ -1217,7 +1245,7 @@
   flex-direction: column;
   gap: 8px;
   font-size: 14px;
-  color: #d1d5db;
+  color: #fff;
 }
 .dv .mfoot .c {
   flex: 1;
@@ -1225,7 +1253,7 @@
   flex-direction: column;
   gap: 12px;
   font-size: 14px;
-  color: #d1d5db;
+  color: #fff;
 }
 .dv .mfoot .c h4 {
   font-size: 12px;
@@ -1250,18 +1278,18 @@
   justify-content: space-between;
   padding-top: 28px;
   font-size: 13px;
-  color: #9ca3af;
+  color: #fff;
   align-items: center;
 }
 .dv .mfoot .cp {
   font-size: 14px;
-  color: #d1d5db;
+  color: #fff;
 }
 .dv .mfoot .lk {
   display: flex;
   gap: 20px;
   font-size: 13px;
-  color: #9ca3af;
+  color: #fff;
 }
 .dv .mfoot .bx.on {
   background: #fff;

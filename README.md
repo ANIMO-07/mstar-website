@@ -62,6 +62,25 @@ The current section is highlighted in the desktop nav from `<body data-nav="impa
 - `utilities.css` holds helpers such as `fs-16`, `gap-16`, `flex-1`, `h-110`. They are `!important`,
   so they behave like the inline styles they replaced. Rare, one-off styles are still inline.
 
+### Theme (colours and fonts)
+
+The palette comes from the Figma "Theme 3" export and lives in one place, the `:root` block of
+`assets/css/base.css`:
+
+| Token                          | Use                                                                                                                                                      |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--navy`                       | dark surfaces: announcement bar, footer                                                                                                                  |
+| `--blue`                       | primary buttons                                                                                                                                          |
+| `--heading`                    | section headings (every `h2`)                                                                                                                            |
+| `--accent`                     | terracotta: "view all" links (`class="link link-accent"`), news categories, event details, carousel controls, Join Us buttons, the Greater Than Us strip |
+| `--g50` / `--g100`             | page background / alternate section background                                                                                                           |
+| `--g200` / `--g300`            | borders and lines                                                                                                                                        |
+| `--g500` / `--g700` / `--g900` | muted text / secondary text / primary text                                                                                                               |
+
+Fonts are DM Sans (everything) and Archivo (nav "Join Us"/Search and the small category labels),
+loaded from Google Fonts in each page's `<head>`. To re-theme, change the tokens first; only a few
+component rules (dark header, buttons, footer, strip) use colours directly.
+
 ### Anchor links (`page.html#section`)
 
 The mobile copy of an id carries a `-m` suffix (`id="publications"` on desktop,
