@@ -1,338 +1,279 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Research Engineers | MSTAR</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
-<style>
-:root{--navy:#0B1B3A;--g50:#F9FAFB;--g100:#F3F4F6;--g200:#E5E7EB;--g300:#D1D5DB;--g500:#6B7280;--g700:#374151;--g900:#111827;--px:max(32px,calc((100% - 1200px)/2))}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fff}
-.mv{display:none}
-@media (min-width:1024px){html{scroll-padding-top:140px}}
-@media (max-width:1023px){.dv{display:none}.mv{display:block}html{scroll-padding-top:70px}}
+  <head>
+    <meta charset="utf-8" />
+    <title>Research Engineers | MSTAR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/desktop.css" />
+    <link rel="stylesheet" href="assets/css/mobile.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+  </head>
+  <body class="page-research-engineers" data-nav="school">
+    <!-- ============ Desktop layout (shown above 1023px) ============ -->
+    <div class="pg dv">
+      <div data-include="header-desktop"></div>
 
-/* ===== Desktop layout (shown above 1023px) ===== */
-.dv.pg{font-family:Inter,system-ui,sans-serif;color:var(--g900);background:#fff;width:1440px;margin:0 auto;font-size:16px;line-height:1.4}
-.dv .sec{padding:80px var(--px);display:flex;flex-direction:column;gap:40px}
-.dv .alt{background:var(--g100)}
-.dv .dark{background:var(--navy);color:#fff}
-.dv .row{display:flex;gap:24px}
-.dv .row>*{flex:1}
-.dv .hd{display:flex;justify-content:space-between;align-items:flex-end}
-.dv .eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--g500);text-transform:uppercase}
-.dv .dark .eyebrow{color:var(--g300)}
-.dv h1{font-size:52px;line-height:1.15;font-weight:700}
-.dv h2{font-size:36px;font-weight:700;line-height:1.15}
-.dv h3{font-size:20px;font-weight:600}
-.dv .link{font-size:15px;font-weight:600;color:var(--navy)}
-.dv .dark .link{color:#fff}
-.dv .muted{color:var(--g500);font-size:14px}
-.dv .dark .muted{color:var(--g300)}
-.dv .lead{font-size:18px;color:var(--g700)}
-.dv .dark .lead{color:var(--g300)}
-.dv .img{background:var(--g200);color:var(--g500);font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;text-align:center}
-.dv .dark .img{background:#1F2F55;color:#9CA3AF}
-.dv .btn{display:inline-block;padding:14px 24px;border-radius:6px;font-weight:600;font-size:15px;background:var(--navy);color:#fff;border:1px solid var(--navy)}
-.dv .btn.sec2{background:transparent;color:var(--navy)}
-.dv .btn.light{background:#fff;color:var(--navy);border-color:#fff}
-.dv .btn.ol{background:transparent;color:#fff;border-color:#fff}
-.dv .ann{background:var(--navy);color:#fff;padding:12px var(--px);display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:500}
-.dv nav{display:flex;justify-content:space-between;align-items:center;padding:18px var(--px);border-bottom:1px solid var(--g200)}
-.dv .ann{position:sticky;top:0;z-index:51;height:44px}
-.dv nav{position:sticky;top:44px;z-index:50;background:#fff}
-.dv .brand{display:flex;gap:12px;align-items:center}
-.dv .logo{width:52px;height:52px;flex:none;border-radius:50%;background:var(--g300);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--g700)}
-.dv .brand small{font-size:14px;font-weight:700;color:var(--navy);line-height:1.25}
-.dv .nav{display:flex;gap:36px;align-items:center;font-weight:500}
-.dv .nav .on{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
-.dv .nav .btn{padding:10px 20px}
-.dv .search{border:1px solid var(--g300);border-radius:20px;padding:9px 14px;font-size:14px;display:flex;gap:8px;align-items:center;color:var(--g700)}
-.dv .search i{width:14px;height:14px;border:2px solid var(--g700);border-radius:50%}
-.dv .band{display:flex;gap:64px;align-items:center;padding:72px var(--px)}
-.dv .band>*{flex:1}
-.dv .page-title{padding:56px var(--px) 48px;background:var(--g50);border-bottom:1px solid var(--g200);display:flex;flex-direction:column;gap:14px}
-.dv .crumb{font-size:13px;color:var(--g500)}
-.dv .card{display:flex;flex-direction:column;gap:12px}
-.dv .box{background:#fff;border:1px solid var(--g200);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px}
-.dv .ic{width:48px;height:48px;border-radius:8px;background:var(--g200)}
-.dv .chip{font-size:12px;font-weight:600;color:var(--g700);background:var(--g100);border-radius:12px;padding:4px 10px;align-self:flex-start}
-.dv .sub{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin-bottom:8px}
-.dv .person{display:flex;flex-direction:column;gap:10px}
-.dv .person .img{height:260px}
-.dv .person h3{font-size:17px}
-.dv .avatar{border-radius:50%!important}
-.dv .tabs{display:flex;gap:8px}
-.dv .tabs span{padding:10px 20px;border:1px solid var(--g300);border-radius:20px;font-size:14px;font-weight:600;color:var(--g700)}
-.dv .tabs span:first-child{background:var(--navy);color:#fff;border-color:var(--navy)}
-.dv .search-in{border:1px solid var(--g300);border-radius:6px;padding:12px 16px;font-size:14px;color:var(--g500);background:#fff;width:320px}
-.dv .facility{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid var(--g200);border-radius:8px;overflow:hidden}
-.dv .facility .t{padding:0 20px 20px;display:flex;flex-direction:column;gap:8px}
-.dv .sub-sec{border-top:1px solid var(--g300);padding-top:48px;display:flex;gap:64px;align-items:center}
-.dv .sub-sec>*{flex:1}
-.dv .doc{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid var(--g200);font-size:15px;font-weight:500}
-.dv .doc:last-child{border-bottom:1px solid var(--g200)}
-.dv .doc small{color:var(--g500);font-weight:400;font-size:12px}
-.dv .cal{border:1px solid var(--g200);border-radius:8px;background:#fff;padding:20px;display:flex;flex-direction:column;gap:12px}
-.dv .cal .e{display:flex;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--g200);font-size:14px}
-.dv .cal .e b{width:70px;color:var(--navy)}
-.dv a{color:inherit;text-decoration:none}
-.dv a.link:hover,.dv .mfoot a:hover,.dv .nav a:hover{text-decoration:underline}
-.dv .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.dv .pc{display:flex;gap:24px;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:24px;align-items:flex-start}
-.dv .pc .ph{width:140px;height:168px;flex:none;border-radius:8px}
-.dv .pc .tx{display:flex;flex-direction:column;gap:6px;min-width:0}
-.dv .pc h3{font-size:20px}
-.dv .pc .desig{font-size:14px;font-weight:600;color:var(--g700)}
-.dv .pc .mail{font-size:14px;color:var(--navy);font-weight:500;word-break:break-all}
-.dv .pc .aff{margin-top:8px;display:flex;flex-direction:column;gap:6px}
-.dv .pc .chips{display:flex;flex-wrap:wrap;gap:6px}
-.dv .pc .chip{align-self:auto}
-.dv .alpha{display:flex;gap:6px;flex-wrap:wrap}
-.dv .alpha span{width:30px;height:30px;border:1px solid var(--g300);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--g700);background:#fff}
-.dv .mfoot{background:#0B1B3A;color:#fff;padding:64px var(--px) 28px;font-family:Inter,system-ui,sans-serif}
-.dv .mfoot .top{display:flex;gap:64px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.18)}
-.dv .mfoot .b{flex:1.4;display:flex;flex-direction:column;gap:16px}
-.dv .mfoot .bl{display:flex;gap:12px;align-items:center}
-.dv .mfoot .lg{width:52px;height:52px;flex:none;aspect-ratio:1/1;border-radius:50%;background:#374151;display:flex;align-items:center;justify-content:center;font-size:11px;color:#D1D5DB}
-.dv .mfoot b.w{font-size:22px;display:block;line-height:1.1}
-.dv .mfoot small{font-size:16px;font-weight:600;color:#fff;line-height:1.3}
-.dv .mfoot .ct{display:flex;flex-direction:column;gap:8px;font-size:14px;color:#D1D5DB}
-.dv .mfoot .c{flex:1;display:flex;flex-direction:column;gap:12px;font-size:14px;color:#D1D5DB}
-.dv .mfoot .c h4{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin-bottom:4px}
-.dv .mfoot .in{display:inline-flex;padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-weight:600;font-size:13px;color:#fff;align-self:flex-start}
-.dv .mfoot .bot{display:flex;justify-content:space-between;padding-top:24px;font-size:13px;color:#9CA3AF}
-.dv .mfoot .bot{align-items:center;padding-top:28px}
-.dv .mfoot .bot span+span{margin-left:0}
-.dv .mfoot .bl2{display:flex;flex-direction:column;gap:18px}
-.dv .mfoot .soc{display:flex;gap:12px}
-.dv .mfoot .soc span{width:40px;height:40px;border:1.5px solid #fff;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;font-weight:700}
-.dv .mfoot .cp{font-size:14px;color:#D1D5DB}
-.dv .mfoot .lk{display:flex;gap:20px;font-size:13px;color:#9CA3AF}
-.dv .mfoot .rt{display:flex;gap:40px;align-items:flex-end}
-.dv .mfoot .tools{display:flex;flex-direction:column;gap:12px;align-items:flex-end}
-.dv .mfoot .tools .r{display:flex;gap:10px}
-.dv .mfoot .bx{border:1px solid rgba(255,255,255,.7);padding:11px 16px;font-size:14px;color:#fff;line-height:1}
-.dv .mfoot .bx.act{background:#F5A800;border-color:#F5A800;color:#0B1B3A;font-weight:700}
-.dv .mfoot .bx.on{background:#fff;color:#0B1B3A;font-weight:600;border-color:#fff}
-.dv .mfoot .up{width:44px;height:44px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff}
-.dv.pg{width:100%;max-width:none}
-@media (max-width:1180px){
-.dv .nav{gap:24px}
-.dv .nav .btn,.dv .nav .search{white-space:nowrap}
-.dv nav{gap:20px}
-}
-/* ===== Mobile layout (shown at 1023px and below) ===== */
-.mv.pg{font-family:Inter,system-ui,sans-serif;color:var(--g900);background:#fff;width:100%;max-width:480px;margin:0 auto;font-size:15px;line-height:1.45}
-.mv a{color:inherit;text-decoration:none}
-.mv .sec{padding:40px 20px;display:flex;flex-direction:column;gap:24px}
-.mv .alt{background:var(--g100)}
-.mv .stack{display:flex;flex-direction:column;gap:14px}
-.mv .hd{display:flex;flex-direction:column;gap:6px}
-.mv .hd .link{margin-top:2px}
-.mv .eyebrow{font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--g500);text-transform:uppercase}
-.mv h1{font-size:32px;line-height:1.15;color:var(--navy);font-weight:700}
-.mv h2{font-size:26px;font-weight:700;line-height:1.15}
-.mv h3{font-size:17px;font-weight:600;line-height:1.3}
-.mv .link{font-size:14px;font-weight:600;color:var(--navy)}
-.mv .muted{color:var(--g500);font-size:14px}
-.mv .img{background:var(--g200);color:var(--g500);font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;text-align:center}
-.mv .btn{display:flex;justify-content:center;align-items:center;padding:14px 20px;border-radius:6px;font-weight:600;font-size:15px;background:var(--navy);color:#fff;border:1px solid var(--navy);min-height:48px}
-.mv .btn.sec2{background:transparent;color:var(--navy)}
-.mv .ann{background:var(--navy);color:#fff;padding:10px 20px;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:500;line-height:1.35}
-.mv nav{position:sticky;top:0;z-index:50;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--g200)}
-.mv .brand{display:flex;gap:8px;align-items:center;min-width:0}
-.mv .logo{width:36px;height:36px;flex:none;border-radius:50%;background:var(--g300);display:flex;align-items:center;justify-content:center;font-size:8px;color:var(--g700)}
-.mv .brand small{font-size:11px;font-weight:700;color:var(--navy);line-height:1.25;display:block}
-.mv .menu{width:44px;height:44px;flex:none;display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:center}
-.mv .menu i{display:block;width:22px;height:2px;background:var(--navy);border-radius:1px}
-.mv .hero{display:flex;flex-direction:column;gap:24px;padding:32px 20px 28px;background:var(--g50);border-bottom:1px solid var(--g200)}
-.mv .ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
-.mv .dots{display:flex;gap:8px}
-.mv .dots i{width:8px;height:8px;border-radius:50%;background:var(--g300)}
-.mv .dots i:first-child{background:var(--navy)}
-.mv .arr{display:flex;gap:10px}
-.mv .arr span{width:36px;height:36px;border:1px solid var(--g300);border-radius:50%;display:flex;align-items:center;justify-content:center}
-.mv .box{background:#fff;border:1px solid var(--g200);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:10px}
-.mv .card{display:flex;flex-direction:column;gap:10px}
-.mv .ev{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--g200)}
-.mv .ev:last-child{border-bottom:1px solid var(--g200)}
-.mv .date{width:56px;height:56px;flex:none;background:var(--g100);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:19px;color:var(--navy)}
-.mv .date small{font-size:10px;color:var(--g500);font-weight:600}
-.mv .tile{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:14px}
-.mv .tile .img{width:84px;height:84px;flex:none;font-size:11px}
-.mv .join{align-items:center;text-align:center;background:#fff}
-.mv .join .box{width:100%;align-items:center}
-.mv .ip{padding:36px 20px;display:flex;flex-direction:column;gap:20px;background:var(--g100)}
-.mv .ip h2{text-align:center;font-size:24px}
-.mv .ip .track{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mv .ip .logo-ph{height:68px;background:#fff;border:1px solid var(--g200);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--g500);font-size:12px;font-weight:500}
-.mv .mfoot{background:#0B1B3A;color:#fff;padding:40px 20px 24px}
-.mv .mfoot .bl{display:flex;gap:10px;align-items:center}
-.mv .mfoot .lg{width:40px;height:40px;flex:none;border-radius:50%;background:#374151;display:flex;align-items:center;justify-content:center;font-size:9px;color:#D1D5DB}
-.mv .mfoot small{font-size:13px;font-weight:600;color:#fff;line-height:1.3}
-.mv .mfoot .ct{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#D1D5DB;margin:16px 0}
-.mv .mfoot .in{display:inline-flex;padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-weight:600;font-size:13px;color:#fff}
-.mv .mfoot .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px 16px;padding:28px 0;margin-top:24px;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .c{display:flex;flex-direction:column;gap:10px;font-size:13px;color:#D1D5DB}
-.mv .mfoot .c.full{grid-column:1 / -1}
-.mv .mfoot .c h4{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin-bottom:2px}
-.mv .mfoot .bot{display:flex;flex-direction:column;gap:10px;padding-top:20px;font-size:12px;color:#9CA3AF}
-.mv .mfoot .lk{display:flex;gap:18px}
-.mv .crumb{font-size:12px;color:var(--g500)}
-.mv .lead{font-size:16px;color:var(--g700)}
-.mv .chip{display:inline-block;align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:12px;background:var(--g100);color:var(--g700)}
-.mv .chip.live{background:#E6F4EA;color:#1E6B34}
-.mv .page-title{display:flex;flex-direction:column;gap:14px;padding:28px 20px 28px;background:var(--g50);border-bottom:1px solid var(--g200)}
-.mv .sub{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
-.mv .past{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--g200)}
-.mv .past:last-of-type{border-bottom:1px solid var(--g200)}
-.mv .yr{font-size:13px;font-weight:700;color:var(--navy);width:44px;flex:none}
-.mv .avatar{border-radius:50%;flex:none}
-.mv .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.mv .stats b{display:block;font-size:26px;color:var(--navy)}
-.mv .stats span{font-size:12px}
-.mv .band{display:flex;flex-direction:column;gap:20px;padding:36px 20px}
-.mv .band.dark{background:var(--navy);color:#fff}
-.mv .band.dark .eyebrow{color:var(--g300)}
-.mv .band.dark .img{background:#1F2F55;color:#9CA3AF}
-.mv .btn.light{background:#fff;color:var(--navy);border-color:#fff}
-.mv .search-in{border:1px solid var(--g300);border-radius:20px;padding:12px 16px;font-size:14px;color:var(--g700);background:#fff}
-.mv .pills{display:flex;gap:8px;overflow:hidden}
-.mv .pills a{flex:none;padding:9px 14px;border:1px solid var(--g300);border-radius:20px;font-size:13px;font-weight:500;background:#fff}
-.mv .pills a.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.mv .pc{display:flex;gap:14px;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:14px}
-.mv .pc .ph{width:84px;height:104px;flex:none;border-radius:6px;font-size:11px}
-.mv .pc .tx{display:flex;flex-direction:column;gap:4px;min-width:0}
-.mv .pc .desig{font-size:13px;color:var(--g700)}
-.mv .pc .mail{font-size:13px;color:var(--navy);font-weight:500;word-break:break-all}
-.mv .pc .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.mv .field{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
-.mv .field div{border:1px solid var(--g300);border-radius:6px;padding:13px 14px;font-weight:400;color:var(--g500);background:#fff;min-height:48px}
-.mv .cal{background:#fff;border:1px solid var(--g200);border-radius:8px;padding:14px}
-.mv .cal .g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:12px;text-align:center;margin-top:10px}
-.mv .cal .g div{padding:8px 0;border-radius:4px}
-.mv .cal .g .d{font-weight:700;color:var(--g500);font-size:10px}
-.mv .cal .g .e{background:var(--navy);color:#fff}
-.mv .tbl{border:1px solid var(--g200);border-radius:8px;background:#fff;overflow:hidden}
-.mv .tbl .r{padding:14px;border-top:1px solid var(--g200);display:flex;flex-direction:column;gap:2px}
-.mv .tbl .r:first-child{border-top:0}
-.mv .mfoot{padding:32px 20px 24px}
-.mv .mfoot .acc{border-top:1px solid rgba(255,255,255,.18);margin-top:24px}
-.mv .mfoot .acc .row{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0;border-bottom:1px solid rgba(255,255,255,.18);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff}
-.mv .mfoot .acc .row span+span{font-size:14px;font-weight:400;letter-spacing:0;color:#D1D5DB}
-.mv .mfoot .cta{display:flex;gap:10px;margin-top:20px}
-.mv .mfoot .cta a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-size:14px;font-weight:600;color:#fff}
-.mv .mfoot .cta a.p{background:#fff;color:#0B1B3A;border-color:#fff}
-.mv .mfoot .info{display:flex;flex-direction:column;gap:2px;margin-top:16px;font-size:13px;color:#D1D5DB}
-.mv .mfoot .info span{padding:8px 0}
-.mv .mfoot .bot{flex-direction:row;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .up{width:44px;height:44px;border:1px solid rgba(255,255,255,.5);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;flex:none}
-.mv .mm{display:block}
-.mv .mm summary{list-style:none;cursor:pointer}
-.mv .mm summary::-webkit-details-marker{display:none}
-.mv .mm .mpanel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--g200);box-shadow:0 12px 24px rgba(11,27,58,.12);padding:6px 20px 20px;display:flex;flex-direction:column}
-.mv .mm .mpanel a{padding:15px 0;font-size:17px;font-weight:600;color:var(--navy);border-top:1px solid var(--g200)}
-.mv .mm .mpanel a:first-child{border-top:0}
-.mv .mm .mpanel .btn{margin-top:8px;color:#fff;border-top:1px solid var(--navy)}
-.mv .mm .mpanel .sbox{margin-top:12px;border:1px solid var(--g300);border-radius:20px;padding:12px 16px;font-size:15px;color:var(--g700)}
-.mv .mm[open] .menu i:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.mv .mm[open] .menu i:nth-child(2){opacity:0}
-.mv .mm[open] .menu i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mv .mfoot .acc summary{list-style:none;cursor:pointer}
-.mv .mfoot .acc summary::-webkit-details-marker{display:none}
-.mv .mfoot .acc .pm::before{content:"＋"}
-.mv .mfoot .acc details[open] .pm::before{content:"－"}
-.mv .mfoot .acc .lnks{display:flex;flex-direction:column;border-bottom:1px solid rgba(255,255,255,.18);font-size:14px;color:#D1D5DB}
-.mv .mfoot .acc .lnks a{padding:12px 0}
-.mv .mfoot .acc .row{border-bottom:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .acc details[open] summary.row{border-bottom:0}
-.mv.pg{max-width:none}
-</style>
-</head>
-<body>
-<div class="pg dv">
-<div class="ann"><a href="https://iitk.ac.in" target="_blank" rel="noopener">IIT Kanpur ↗</a><span>[Placeholder] Admissions open for BTech in Space Science &amp; Engineering, 2027 batch &nbsp;<a href="school.html#programs"><b>Learn more →</b></a></span></div>
+      <div
+        class="page-title dir-row items-center gap-64 p-68-px-58"
+        style="min-height: 487px; box-sizing: border-box"
+      >
+        <div style="flex: 1; display: flex; flex-direction: column; gap: 14px">
+          <!-- prettier-ignore -->
+          <span class="crumb"><a href="index.html">Home</a> / <a href="school.html">School</a> / Researchers</span>
+          <h1 class="text-navy">Researchers</h1>
+          <p class="lead maxw-640">Placeholder: Research engineers and Postdocs at MSTAR</p>
+        </div>
+        <div class="search-in" style="width: 360px">Search researchers</div>
+      </div>
+      <section class="sec gap-28" style="padding-top: 56px">
+        <div class="hd">
+          <span class="muted fs-15 fw-600">8 people · sorted A–Z by name</span>
+          <a class="link" href="school.html#people">← Back to School</a>
+        </div>
+        <div class="pgrid">
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer A</h3>
+              <span class="desig">Principal Research Engineer</span>
+              <a class="mail" href="mailto:engineer.a@iitk.ac.in">engineer.a@iitk.ac.in</a>
+              <div class="aff">
+                <span class="eyebrow">Affiliated with</span>
+                <div class="chips">
+                  <a class="chip" href="space-manufacturing-microgravity.html">SPµRC</a>
+                  <a class="chip" href="smallsat-payload-sparq.html">SPARQ</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer B</h3>
+              <span class="desig">Senior Research Engineer</span>
+              <a class="mail" href="mailto:engineer.b@iitk.ac.in">engineer.b@iitk.ac.in</a>
+              <div class="aff">
+                <span class="eyebrow">Affiliated with</span>
+                <div class="chips">
+                  <a class="chip" href="propulsion-launch-materials.html">
+                    Propulsion &amp; Launch
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer C</h3>
+              <span class="desig">Research Engineer</span>
+              <a class="mail" href="mailto:engineer.c@iitk.ac.in">engineer.c@iitk.ac.in</a>
+              <div class="aff">
+                <span class="eyebrow">Affiliated with</span>
+                <div class="chips">
+                  <a class="chip" href="space-science-habitats-exploration.html">Space Science</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer D</h3>
+              <span class="desig">Research Engineer</span>
+              <a class="mail" href="mailto:engineer.d@iitk.ac.in">engineer.d@iitk.ac.in</a>
+              <div class="aff">
+                <span class="eyebrow">Affiliated with</span>
+                <div class="chips">
+                  <a class="chip" href="earth-observation.html">EO</a>
+                  <a class="chip" href="space-communications-gnc.html">GNC</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer E</h3>
+              <span class="desig">Senior Research Engineer</span>
+              <a class="mail" href="mailto:engineer.e@iitk.ac.in">engineer.e@iitk.ac.in</a>
+              <div class="aff">
+                <span class="eyebrow">Affiliated with</span>
+                <div class="chips">
+                  <a class="chip" href="space-situational-awareness.html">SSA</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer F</h3>
+              <span class="desig">Research Engineer</span>
+              <a class="mail" href="mailto:engineer.f@iitk.ac.in">engineer.f@iitk.ac.in</a>
+              <div class="aff">
+                <span class="eyebrow">Affiliated with</span>
+                <div class="chips">
+                  <a class="chip" href="space-manufacturing-microgravity.html">SPµRC</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer G</h3>
+              <span class="desig">Principal Research Engineer</span>
+              <a class="mail" href="mailto:engineer.g@iitk.ac.in">engineer.g@iitk.ac.in</a>
+              <div class="aff">
+                <span class="eyebrow">Affiliated with</span>
+                <div class="chips">
+                  <a class="chip" href="space-communications-gnc.html">GNC</a>
+                  <a class="chip" href="smallsat-payload-sparq.html">SPARQ</a>
+                  <a class="chip" href="space-science-habitats-exploration.html">Space Science</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer H</h3>
+              <span class="desig">Research Engineer</span>
+              <a class="mail" href="mailto:engineer.h@iitk.ac.in">engineer.h@iitk.ac.in</a>
+              <div class="aff">
+                <span class="eyebrow">Affiliated with</span>
+                <div class="chips"><a class="chip" href="earth-observation.html">EO</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<nav>
-  <a class="brand" href="index.html"><img src="iitk_logo.png" alt="IIT Kanpur" style="width:52px;height:52px;flex:none;display:block"><span style="width:1px;height:52px;background:var(--g300);flex:none"></span><div class="logo">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-  <div class="nav"><a href="impact.html">Impact</a><a href="community.html">Community</a><a class="on" href="school.html">School</a><a class="btn" href="index.html#join">Join Us</a><div class="search"><i></i>Search</div></div>
-</nav>
-<div class="page-title" style="flex-direction:row;align-items:center;gap:64px;padding:68px var(--px) 58px;min-height:487px;box-sizing:border-box">
-  <div style="flex:1;display:flex;flex-direction:column;gap:14px">
-    <span class="crumb"><a href="index.html">Home</a> / <a href="school.html">School</a> / Researchers</span>
-    <h1 style="color:var(--navy)">Researchers</h1>
-    <p class="lead" style="max-width:640px">Placeholder: Research engineers and Postdocs at MSTAR</p>
-  </div>
-  <div class="search-in" style="width:360px">Search researchers</div>
-</div>
-<section class="sec" style="gap:28px;padding-top:56px">
-  <div class="hd"><span class="muted" style="font-size:15px;font-weight:600">8 people · sorted A–Z by name</span><a class="link" href="school.html#people">← Back to School</a></div>
-  <div class="pgrid">
-    <div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer A</h3><span class="desig">Principal Research Engineer</span><a class="mail" href="mailto:engineer.a@iitk.ac.in">engineer.a@iitk.ac.in</a><div class="aff"><span class="eyebrow">Affiliated with</span><div class="chips"><a class="chip" href="space-manufacturing-microgravity.html">SPµRC</a><a class="chip" href="smallsat-payload-sparq.html">SPARQ</a></div></div></div></div>
-    <div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer B</h3><span class="desig">Senior Research Engineer</span><a class="mail" href="mailto:engineer.b@iitk.ac.in">engineer.b@iitk.ac.in</a><div class="aff"><span class="eyebrow">Affiliated with</span><div class="chips"><a class="chip" href="propulsion-launch-materials.html">Propulsion &amp; Launch</a></div></div></div></div>
-    <div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer C</h3><span class="desig">Research Engineer</span><a class="mail" href="mailto:engineer.c@iitk.ac.in">engineer.c@iitk.ac.in</a><div class="aff"><span class="eyebrow">Affiliated with</span><div class="chips"><a class="chip" href="space-science-habitats-exploration.html">Space Science</a></div></div></div></div>
-    <div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer D</h3><span class="desig">Research Engineer</span><a class="mail" href="mailto:engineer.d@iitk.ac.in">engineer.d@iitk.ac.in</a><div class="aff"><span class="eyebrow">Affiliated with</span><div class="chips"><a class="chip" href="earth-observation.html">EO</a><a class="chip" href="space-communications-gnc.html">GNC</a></div></div></div></div>
-    <div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer E</h3><span class="desig">Senior Research Engineer</span><a class="mail" href="mailto:engineer.e@iitk.ac.in">engineer.e@iitk.ac.in</a><div class="aff"><span class="eyebrow">Affiliated with</span><div class="chips"><a class="chip" href="space-situational-awareness.html">SSA</a></div></div></div></div>
-    <div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer F</h3><span class="desig">Research Engineer</span><a class="mail" href="mailto:engineer.f@iitk.ac.in">engineer.f@iitk.ac.in</a><div class="aff"><span class="eyebrow">Affiliated with</span><div class="chips"><a class="chip" href="space-manufacturing-microgravity.html">SPµRC</a></div></div></div></div>
-    <div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer G</h3><span class="desig">Principal Research Engineer</span><a class="mail" href="mailto:engineer.g@iitk.ac.in">engineer.g@iitk.ac.in</a><div class="aff"><span class="eyebrow">Affiliated with</span><div class="chips"><a class="chip" href="space-communications-gnc.html">GNC</a><a class="chip" href="smallsat-payload-sparq.html">SPARQ</a><a class="chip" href="space-science-habitats-exploration.html">Space Science</a></div></div></div></div>
-    <div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer H</h3><span class="desig">Research Engineer</span><a class="mail" href="mailto:engineer.h@iitk.ac.in">engineer.h@iitk.ac.in</a><div class="aff"><span class="eyebrow">Affiliated with</span><div class="chips"><a class="chip" href="earth-observation.html">EO</a></div></div></div></div>
-  </div>
-</section>
-
-
-
-
-
-<footer class="mfoot">
-  <div class="top">
-    <div class="b">
-      <a class="bl" href="index.html"><div class="lg">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-      <div class="ct"><span>IIT Kanpur, Kanpur 208016</span><span>mstar@iitk.ac.in</span><span>+91 00000 00000</span></div>
-      <a class="in" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <div data-include="footer-desktop"></div>
     </div>
-    <div class="c"><h4>Impact</h4><a href="impact.html#research-centres">Research Centres</a><a href="impact.html#lab-to-orbit">Lab to Orbit Missions</a><a href="impact.html#publications">Publications</a><a href="impact.html#startups">Innovation &amp; Startups</a><a href="impact.html#data">Data &amp; Open Resources</a></div>
-    <div class="c"><h4>Community</h4><a href="community.html#news">News</a><a href="community.html#events">Events</a><a href="community.html#partners">Partnerships &amp; Outreach</a><a href="antariksh-stemporium.html">Antariksh STEMporium</a><a href="partner-with-us.html">Partner With Us</a><a href="https://iitk.ac.in/dora/greaterthanus/">Give Back</a></div>
-    <div class="c"><h4>School</h4><a href="school.html#programs">Academic Programs</a><a href="school.html#people">People</a><a href="https://www.iitk.ac.in/space" target="_blank" rel="noopener">Department of SPASE</a><a href="school.html">About MSTAR</a><a href="partner-with-us.html">Join Us</a></div>
-  </div>
-  <div class="bot">
-    <div class="cp">© YYYY MSTAR, IIT Kanpur. All rights reserved.</div>
-    <div class="lk"><a href="404.html">Privacy</a><a href="404.html">Sitemap</a></div>
-  </div>
-</footer>
-</div>
-<div class="pg mv">
-<div class="ann"><a href="https://iitk.ac.in" target="_blank" rel="noopener">IIT Kanpur ↗</a><span>[Placeholder] Admissions open for BTech in Space Science &amp; Engineering, 2027 batch <a href="school.html#programs"><b>Learn more →</b></a></span></div>
 
-<nav>
-  <a class="brand" href="index.html"><img src="iitk_logo.png" alt="IIT Kanpur" style="width:36px;height:36px;flex:none;display:block"><span style="width:1px;height:36px;background:var(--g300);flex:none"></span><div class="logo">Logo</div><div><small>Millennium school of<br>Space Technology<br>And Research</small></div></a>
-  <details class="mm"><summary class="menu"><i></i><i></i><i></i></summary><div class="mpanel"><a href="impact.html">Impact</a><a href="community.html">Community</a><a href="school.html">School</a><a class="btn" href="index.html#join">Join Us</a><div class="sbox">Search</div></div></details>
-</nav>
-<div class="page-title">
-  <span class="crumb"><a href="index.html">Home</a> / <a href="school.html">School</a> / Researchers</span>
-  <h1>Researchers</h1>
-  <p class="lead">Placeholder: Research engineers and Postdocs at MSTAR</p>
-  <div class="search-in">Search researchers</div>
-</div>
-<section class="sec" style="gap:18px;padding-top:28px">
-  <div style="display:flex;justify-content:space-between;align-items:center"><span class="muted" style="font-weight:600">8 people · A–Z</span><a class="link" href="school.html#people">← School</a></div>
-  <div class="stack"><div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer A</h3><span class="desig">Principal Research Engineer</span><a class="mail">engineer.a@iitk.ac.in</a><span class="eyebrow" style="margin-top:6px">Affiliated with</span><div class="chips"><a class="chip">SPµRC</a><a class="chip">SPARQ</a></div></div></div><div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer B</h3><span class="desig">Senior Research Engineer</span><a class="mail">engineer.b@iitk.ac.in</a><span class="eyebrow" style="margin-top:6px">Affiliated with</span><div class="chips"><a class="chip">Propulsion &amp; Launch</a></div></div></div><div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer C</h3><span class="desig">Research Engineer</span><a class="mail">engineer.c@iitk.ac.in</a><span class="eyebrow" style="margin-top:6px">Affiliated with</span><div class="chips"><a class="chip">Space Science</a></div></div></div><div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer D</h3><span class="desig">Research Engineer</span><a class="mail">engineer.d@iitk.ac.in</a><span class="eyebrow" style="margin-top:6px">Affiliated with</span><div class="chips"><a class="chip">EO</a><a class="chip">GNC</a></div></div></div><div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer E</h3><span class="desig">Senior Research Engineer</span><a class="mail">engineer.e@iitk.ac.in</a><span class="eyebrow" style="margin-top:6px">Affiliated with</span><div class="chips"><a class="chip">SSA</a></div></div></div><div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer F</h3><span class="desig">Research Engineer</span><a class="mail">engineer.f@iitk.ac.in</a><span class="eyebrow" style="margin-top:6px">Affiliated with</span><div class="chips"><a class="chip">SPµRC</a></div></div></div><div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer G</h3><span class="desig">Principal Research Engineer</span><a class="mail">engineer.g@iitk.ac.in</a><span class="eyebrow" style="margin-top:6px">Affiliated with</span><div class="chips"><a class="chip">GNC</a><a class="chip">SPARQ</a><a class="chip">Space Science</a></div></div></div><div class="pc"><div class="img ph">Photo</div><div class="tx"><h3>Research Engineer H</h3><span class="desig">Research Engineer</span><a class="mail">engineer.h@iitk.ac.in</a><span class="eyebrow" style="margin-top:6px">Affiliated with</span><div class="chips"><a class="chip">EO</a></div></div></div></div>
-</section>
+    <!-- ============ Mobile layout (shown at 1023px and below) ============ -->
+    <div class="pg mv">
+      <div data-include="header-mobile"></div>
 
-<footer class="mfoot">
-  <a class="bl" href="index.html"><div class="lg">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-  <div class="info" style="margin:16px 0 0"><div style="display:flex;flex-wrap:wrap;align-items:center;gap:0"><span style="padding:8px 14px 8px 0">✉ mstar@iitk.ac.in</span><span style="width:1px;height:18px;background:rgba(255,255,255,.4);flex:none"></span><span style="padding:8px 0 8px 14px">☎ +91 00000 00000</span></div><span style="padding:4px 0">⌖ IIT Kanpur, Kanpur 208016</span></div>
-  <div class="cta" style="margin-top:12px;margin-bottom:0"><a class="p" href="partner-with-us.html">Partner with us</a><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a></div>
-  <div class="acc">
-    <details open><summary class="row"><span>Impact</span><span class="pm"></span></summary><div class="lnks"><a href="impact.html#research-centres">Research Centres</a><a href="impact.html#lab-to-orbit">Lab to Orbit Missions</a><a href="impact.html#publications">Publications</a><a href="impact.html#startups">Innovation &amp; Startups</a><a href="impact.html#data">Data &amp; Open Resources</a></div></details>
-    <details><summary class="row"><span>Community</span><span class="pm"></span></summary><div class="lnks"><a href="community.html#news">News</a><a href="community.html#events">Events</a><a href="community.html#partners">Partnerships &amp; Outreach</a><a href="antariksh-stemporium.html">Antariksh STEMporium</a><a href="partner-with-us.html">Partner With Us</a><a href="https://iitk.ac.in/dora/greaterthanus/" target="_blank" rel="noopener">Give Back</a></div></details>
-    <details><summary class="row"><span>School</span><span class="pm"></span></summary><div class="lnks"><a href="school.html#programs">Academic Programs</a><a href="school.html#people">People</a><a href="https://www.iitk.ac.in/space" target="_blank" rel="noopener">Department of SPASE</a><a href="school.html">About MSTAR</a><a href="partner-with-us.html">Join Us</a></div></details>
-  </div>
-  <div class="bot"><div><div>© YYYY MSTAR, IIT Kanpur.</div><div style="margin-top:4px">All rights reserved.</div><div class="lk" style="margin-top:10px"><a href="404.html">Privacy</a><a href="404.html">Sitemap</a></div></div><div class="up">↑</div></div>
-</footer>
-</div>
-<script src="site.js"></script>
-</body>
+      <div class="page-title">
+        <!-- prettier-ignore -->
+        <span class="crumb"><a href="index.html">Home</a> / <a href="school.html">School</a> / Researchers</span>
+        <h1>Researchers</h1>
+        <p class="lead">Placeholder: Research engineers and Postdocs at MSTAR</p>
+        <div class="search-in">Search researchers</div>
+      </div>
+      <section class="sec gap-18" style="padding-top: 28px">
+        <div class="d-flex justify-space-between items-center">
+          <span class="muted fw-600">8 people · A–Z</span>
+          <a class="link" href="school.html#people">← School</a>
+        </div>
+        <div class="stack">
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer A</h3>
+              <span class="desig">Principal Research Engineer</span>
+              <a class="mail">engineer.a@iitk.ac.in</a>
+              <span class="eyebrow mt-6">Affiliated with</span>
+              <div class="chips">
+                <a class="chip">SPµRC</a>
+                <a class="chip">SPARQ</a>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer B</h3>
+              <span class="desig">Senior Research Engineer</span>
+              <a class="mail">engineer.b@iitk.ac.in</a>
+              <span class="eyebrow mt-6">Affiliated with</span>
+              <div class="chips"><a class="chip">Propulsion &amp; Launch</a></div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer C</h3>
+              <span class="desig">Research Engineer</span>
+              <a class="mail">engineer.c@iitk.ac.in</a>
+              <span class="eyebrow mt-6">Affiliated with</span>
+              <div class="chips"><a class="chip">Space Science</a></div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer D</h3>
+              <span class="desig">Research Engineer</span>
+              <a class="mail">engineer.d@iitk.ac.in</a>
+              <span class="eyebrow mt-6">Affiliated with</span>
+              <div class="chips">
+                <a class="chip">EO</a>
+                <a class="chip">GNC</a>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer E</h3>
+              <span class="desig">Senior Research Engineer</span>
+              <a class="mail">engineer.e@iitk.ac.in</a>
+              <span class="eyebrow mt-6">Affiliated with</span>
+              <div class="chips"><a class="chip">SSA</a></div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer F</h3>
+              <span class="desig">Research Engineer</span>
+              <a class="mail">engineer.f@iitk.ac.in</a>
+              <span class="eyebrow mt-6">Affiliated with</span>
+              <div class="chips"><a class="chip">SPµRC</a></div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer G</h3>
+              <span class="desig">Principal Research Engineer</span>
+              <a class="mail">engineer.g@iitk.ac.in</a>
+              <span class="eyebrow mt-6">Affiliated with</span>
+              <div class="chips">
+                <a class="chip">GNC</a>
+                <a class="chip">SPARQ</a>
+                <a class="chip">Space Science</a>
+              </div>
+            </div>
+          </div>
+          <div class="pc">
+            <div class="img ph">Photo</div>
+            <div class="tx">
+              <h3>Research Engineer H</h3>
+              <span class="desig">Research Engineer</span>
+              <a class="mail">engineer.h@iitk.ac.in</a>
+              <span class="eyebrow mt-6">Affiliated with</span>
+              <div class="chips"><a class="chip">EO</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div data-include="footer-mobile"></div>
+    </div>
+
+    <script src="assets/js/partials.js"></script>
+    <script src="assets/js/include.js"></script>
+    <script src="assets/js/site.js"></script>
+  </body>
 </html>

@@ -1,425 +1,634 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Full Name | MSTAR</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
-<style>
-:root{--navy:#0B1B3A;--g50:#F9FAFB;--g100:#F3F4F6;--g200:#E5E7EB;--g300:#D1D5DB;--g500:#6B7280;--g700:#374151;--g900:#111827;--px:max(32px,calc((100% - 1200px)/2))}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fff}
-.mv{display:none}
-@media (min-width:1024px){html{scroll-padding-top:140px}}
-@media (max-width:1023px){.dv{display:none}.mv{display:block}html{scroll-padding-top:70px}}
+  <head>
+    <meta charset="utf-8" />
+    <title>Full Name | MSTAR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/desktop.css" />
+    <link rel="stylesheet" href="assets/css/mobile.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+  </head>
+  <body class="page-faculty-profile" data-nav="school">
+    <!-- ============ Desktop layout (shown above 1023px) ============ -->
+    <div class="pg dv">
+      <div data-include="header-desktop"></div>
 
-/* ===== Desktop layout (shown above 1023px) ===== */
-.dv.pg{font-family:Inter,system-ui,sans-serif;color:var(--g900);background:#fff;width:1440px;margin:0 auto;font-size:16px;line-height:1.4}
-.dv .sec{padding:80px var(--px);display:flex;flex-direction:column;gap:40px}
-.dv .alt{background:var(--g100)}
-.dv .dark{background:var(--navy);color:#fff}
-.dv .row{display:flex;gap:24px}
-.dv .row>*{flex:1}
-.dv .hd{display:flex;justify-content:space-between;align-items:flex-end}
-.dv .dark h1{font-size:52px;line-height:1.15;font-weight:700}
-.dv h2{font-size:36px;font-weight:700;line-height:1.15}
-.dv h3{font-size:20px;font-weight:600}
-.dv .link{font-size:15px;font-weight:600;color:var(--navy)}
-.dv .dark .link{color:#fff}
-.dv .muted{color:var(--g500);font-size:14px}
-.dv .dark .muted{color:var(--g300)}
-.dv .lead{font-size:18px;color:var(--g700)}
-.dv .dark .lead{color:var(--g300)}
-.dv .img{background:var(--g200);color:var(--g500);font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;text-align:center}
-.dv .dark .img{background:#1F2F55;color:#9CA3AF}
-.dv .btn{display:inline-block;padding:14px 24px;border-radius:6px;font-weight:600;font-size:15px;background:var(--navy);color:#fff;border:1px solid var(--navy)}
-.dv .btn.sec2{background:transparent;color:var(--navy)}
-.dv .btn.light{background:#fff;color:var(--navy);border-color:#fff}
-.dv .btn.ol{background:transparent;color:#fff;border-color:#fff}
-.dv .ann{background:var(--navy);color:#fff;padding:12px var(--px);display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:500}
-.dv nav{display:flex;justify-content:space-between;align-items:center;padding:18px var(--px);border-bottom:1px solid var(--g200)}
-.dv .ann{position:sticky;top:0;z-index:51;height:44px}
-.dv nav{position:sticky;top:44px;z-index:50;background:#fff}
-.dv .brand{display:flex;gap:12px;align-items:center}
-.dv .logo{width:52px;height:52px;flex:none;border-radius:50%;background:var(--g300);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--g700)}
-.dv .brand small{font-size:14px;font-weight:700;color:var(--navy);line-height:1.25}
-.dv .nav{display:flex;gap:36px;align-items:center;font-weight:500}
-.dv .nav .on{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
-.dv .nav .btn{padding:10px 20px}
-.dv .search{border:1px solid var(--g300);border-radius:20px;padding:9px 14px;font-size:14px;display:flex;gap:8px;align-items:center;color:var(--g700)}
-.dv .search i{width:14px;height:14px;border:2px solid var(--g700);border-radius:50%}
-.dv .band{display:flex;gap:64px;align-items:center;padding:72px var(--px)}
-.dv .band>*{flex:1}
-.dv .page-title{padding:56px var(--px) 48px;background:var(--g50);border-bottom:1px solid var(--g200);display:flex;flex-direction:column;gap:14px}
-.dv .crumb{font-size:13px;color:var(--g500)}
-.dv .card{display:flex;flex-direction:column;gap:12px}
-.dv .box{background:#fff;border:1px solid var(--g200);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px}
-.dv .ic{width:48px;height:48px;border-radius:8px;background:var(--g200)}
-.dv .chip{font-size:12px;font-weight:600;color:var(--g700);background:var(--g100);border-radius:12px;padding:4px 10px;align-self:flex-start}
-.dv .sub{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin-bottom:8px}
-.dv .person{display:flex;flex-direction:column;gap:10px}
-.dv .person .img{height:260px}
-.dv .person h3{font-size:17px}
-.dv .avatar{border-radius:50%!important}
-.dv .tabs{display:flex;gap:8px}
-.dv .tabs span{padding:10px 20px;border:1px solid var(--g300);border-radius:20px;font-size:14px;font-weight:600;color:var(--g700)}
-.dv .tabs span:first-child{background:var(--navy);color:#fff;border-color:var(--navy)}
-.dv .search-in{border:1px solid var(--g300);border-radius:6px;padding:12px 16px;font-size:14px;color:var(--g500);background:#fff;width:320px}
-.dv .facility{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid var(--g200);border-radius:8px;overflow:hidden}
-.dv .facility .t{padding:0 20px 20px;display:flex;flex-direction:column;gap:8px}
-.dv .sub-sec{border-top:1px solid var(--g300);padding-top:48px;display:flex;gap:64px;align-items:center}
-.dv .sub-sec>*{flex:1}
-.dv .doc{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid var(--g200);font-size:15px;font-weight:500}
-.dv .doc:last-child{border-bottom:1px solid var(--g200)}
-.dv .doc small{color:var(--g500);font-weight:400;font-size:12px}
-.dv .cal{border:1px solid var(--g200);border-radius:8px;background:#fff;padding:20px;display:flex;flex-direction:column;gap:12px}
-.dv .cal .e{display:flex;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--g200);font-size:14px}
-.dv .cal .e b{width:70px;color:var(--navy)}
-.dv a{color:inherit;text-decoration:none}
-.dv a.link:hover,.dv .mfoot a:hover,.dv .nav a:hover{text-decoration:underline}
-.dv .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.dv .pc{display:flex;gap:24px;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:24px;align-items:flex-start}
-.dv .pc .ph{width:140px;height:168px;flex:none;border-radius:8px}
-.dv .pc .tx{display:flex;flex-direction:column;gap:6px;min-width:0}
-.dv .pc h3{font-size:20px}
-.dv .pc .desig{font-size:14px;font-weight:600;color:var(--g700)}
-.dv .pc .mail{font-size:14px;color:var(--navy);font-weight:500;word-break:break-all}
-.dv .pc .aff{margin-top:8px;display:flex;flex-direction:column;gap:6px}
-.dv .pc .chips{display:flex;flex-wrap:wrap;gap:6px}
-.dv .pc .chip{align-self:auto}
-.dv .alpha{display:flex;gap:6px;flex-wrap:wrap}
-.dv .alpha span{width:30px;height:30px;border:1px solid var(--g300);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--g700);background:#fff}
-.dv .pill{font-size:11px;font-weight:700;color:#fff;background:var(--navy);border-radius:12px;padding:4px 12px;align-self:flex-start;letter-spacing:.04em}
-.dv .cbox{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:24px;background:#fff;border:1px solid var(--g200);border-radius:6px;padding:16px 22px}
-.dv .cbox .l{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--g500);text-transform:uppercase;margin-bottom:4px;display:block}
-.dv .cbox .v{font-size:15px;font-weight:500;color:var(--g900)}
-.dv .pubr{display:flex;gap:24px;padding:18px 0;border-top:1px solid var(--g200);align-items:flex-start}
-.dv .pubr:last-of-type{border-bottom:1px solid var(--g200)}
-.dv .pubr .yr{width:56px;font-weight:700;color:var(--navy);flex:none}
-.dv .crs{display:grid;grid-template-columns:130px 2fr 1fr 1fr;gap:16px;padding:16px 20px;border-top:1px solid var(--g200);align-items:center;font-size:15px}
-.dv .crs.h{background:var(--g50);border-top:0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--g500)}
-.dv .code{font-family:ui-monospace,Menlo,monospace;background:var(--g100);border-radius:4px;padding:3px 8px;font-size:13px;justify-self:start}
-.dv .car{overflow:hidden}
-.dv .car .track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.dv .car .track::-webkit-scrollbar{display:none}
-.dv .car .sc{flex:0 0 calc((100% - 60px)/4);scroll-snap-align:start;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:22px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
-.dv .avatar{border-radius:50%!important}
-.dv .cbtn{width:36px;height:36px;border:1px solid var(--g300);border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;cursor:pointer;color:var(--g700)}
-.dv .cbtn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
-.dv .cdots{display:flex;gap:8px}
-.dv .cdots i{width:8px;height:8px;border-radius:50%;background:var(--g300)}
-.dv .cdots i.on{background:var(--navy)}
-.dv .bks{display:flex;gap:22px}
-.dv .bks .b{width:200px;display:flex;flex-direction:column;gap:6px}
-.dv .bks .cv{height:270px;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
-.dv .mfoot{background:#0B1B3A;color:#fff;padding:64px var(--px) 28px;font-family:Inter,system-ui,sans-serif}
-.dv .mfoot .top{display:flex;gap:64px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.18)}
-.dv .mfoot .b{flex:1.4;display:flex;flex-direction:column;gap:16px}
-.dv .mfoot .bl{display:flex;gap:12px;align-items:center}
-.dv .mfoot .lg{width:52px;height:52px;flex:none;aspect-ratio:1/1;border-radius:50%;background:#374151;display:flex;align-items:center;justify-content:center;font-size:11px;color:#D1D5DB}
-.dv .mfoot b.w{font-size:22px;display:block;line-height:1.1}
-.dv .mfoot small{font-size:16px;font-weight:600;color:#fff;line-height:1.3}
-.dv .mfoot .ct{display:flex;flex-direction:column;gap:8px;font-size:14px;color:#D1D5DB}
-.dv .mfoot .c{flex:1;display:flex;flex-direction:column;gap:12px;font-size:14px;color:#D1D5DB}
-.dv .mfoot .c h4{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin-bottom:4px}
-.dv .mfoot .in{display:inline-flex;padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-weight:600;font-size:13px;color:#fff;align-self:flex-start}
-.dv .mfoot .bot{display:flex;justify-content:space-between;padding-top:24px;font-size:13px;color:#9CA3AF}
-.dv .mfoot .bot{align-items:center;padding-top:28px}
-.dv .mfoot .bot span+span{margin-left:0}
-.dv .mfoot .bl2{display:flex;flex-direction:column;gap:18px}
-.dv .mfoot .soc{display:flex;gap:12px}
-.dv .mfoot .soc span{width:40px;height:40px;border:1.5px solid #fff;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;font-weight:700}
-.dv .mfoot .cp{font-size:14px;color:#D1D5DB}
-.dv .mfoot .lk{display:flex;gap:20px;font-size:13px;color:#9CA3AF}
-.dv .mfoot .rt{display:flex;gap:40px;align-items:flex-end}
-.dv .mfoot .tools{display:flex;flex-direction:column;gap:12px;align-items:flex-end}
-.dv .mfoot .tools .r{display:flex;gap:10px}
-.dv .mfoot .bx{border:1px solid rgba(255,255,255,.7);padding:11px 16px;font-size:14px;color:#fff;line-height:1}
-.dv .mfoot .bx.act{background:#F5A800;border-color:#F5A800;color:#0B1B3A;font-weight:700}
-.dv .mfoot .bx.on{background:#fff;color:#0B1B3A;font-weight:600;border-color:#fff}
-.dv .mfoot .up{width:44px;height:44px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff}
-.dv.pg{width:100%;max-width:none}
-@media (max-width:1180px){
-.dv .nav{gap:24px}
-.dv .nav .btn,.dv .nav .search{white-space:nowrap}
-.dv nav{gap:20px}
-}
-/* ===== Mobile layout (shown at 1023px and below) ===== */
-.mv.pg{font-family:Inter,system-ui,sans-serif;color:var(--g900);background:#fff;width:100%;max-width:480px;margin:0 auto;font-size:15px;line-height:1.45}
-.mv a{color:inherit;text-decoration:none}
-.mv .sec{padding:40px 20px;display:flex;flex-direction:column;gap:24px}
-.mv .alt{background:var(--g100)}
-.mv .stack{display:flex;flex-direction:column;gap:14px}
-.mv .hd{display:flex;flex-direction:column;gap:6px}
-.mv .hd .link{margin-top:2px}
-.mv .eyebrow{font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--g500);text-transform:uppercase}
-.mv h1{font-size:32px;line-height:1.15;color:var(--navy);font-weight:700}
-.mv h2{font-size:26px;font-weight:700;line-height:1.15}
-.mv h3{font-size:17px;font-weight:600;line-height:1.3}
-.mv .link{font-size:14px;font-weight:600;color:var(--navy)}
-.mv .muted{color:var(--g500);font-size:14px}
-.mv .img{background:var(--g200);color:var(--g500);font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;text-align:center}
-.mv .btn{display:flex;justify-content:center;align-items:center;padding:14px 20px;border-radius:6px;font-weight:600;font-size:15px;background:var(--navy);color:#fff;border:1px solid var(--navy);min-height:48px}
-.mv .btn.sec2{background:transparent;color:var(--navy)}
-.mv .ann{background:var(--navy);color:#fff;padding:10px 20px;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:500;line-height:1.35}
-.mv nav{position:sticky;top:0;z-index:50;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--g200)}
-.mv .brand{display:flex;gap:8px;align-items:center;min-width:0}
-.mv .logo{width:36px;height:36px;flex:none;border-radius:50%;background:var(--g300);display:flex;align-items:center;justify-content:center;font-size:8px;color:var(--g700)}
-.mv .brand small{font-size:11px;font-weight:700;color:var(--navy);line-height:1.25;display:block}
-.mv .menu{width:44px;height:44px;flex:none;display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:center}
-.mv .menu i{display:block;width:22px;height:2px;background:var(--navy);border-radius:1px}
-.mv .hero{display:flex;flex-direction:column;gap:24px;padding:32px 20px 28px;background:var(--g50);border-bottom:1px solid var(--g200)}
-.mv .ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
-.mv .dots{display:flex;gap:8px}
-.mv .dots i{width:8px;height:8px;border-radius:50%;background:var(--g300)}
-.mv .dots i:first-child{background:var(--navy)}
-.mv .arr{display:flex;gap:10px}
-.mv .arr span{width:36px;height:36px;border:1px solid var(--g300);border-radius:50%;display:flex;align-items:center;justify-content:center}
-.mv .box{background:#fff;border:1px solid var(--g200);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:10px}
-.mv .card{display:flex;flex-direction:column;gap:10px}
-.mv .ev{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--g200)}
-.mv .ev:last-child{border-bottom:1px solid var(--g200)}
-.mv .date{width:56px;height:56px;flex:none;background:var(--g100);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:19px;color:var(--navy)}
-.mv .date small{font-size:10px;color:var(--g500);font-weight:600}
-.mv .tile{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:14px}
-.mv .tile .img{width:84px;height:84px;flex:none;font-size:11px}
-.mv .join{align-items:center;text-align:center;background:#fff}
-.mv .join .box{width:100%;align-items:center}
-.mv .ip{padding:36px 20px;display:flex;flex-direction:column;gap:20px;background:var(--g100)}
-.mv .ip h2{text-align:center;font-size:24px}
-.mv .ip .track{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mv .ip .logo-ph{height:68px;background:#fff;border:1px solid var(--g200);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--g500);font-size:12px;font-weight:500}
-.mv .mfoot{background:#0B1B3A;color:#fff;padding:40px 20px 24px}
-.mv .mfoot .bl{display:flex;gap:10px;align-items:center}
-.mv .mfoot .lg{width:40px;height:40px;flex:none;border-radius:50%;background:#374151;display:flex;align-items:center;justify-content:center;font-size:9px;color:#D1D5DB}
-.mv .mfoot small{font-size:13px;font-weight:600;color:#fff;line-height:1.3}
-.mv .mfoot .ct{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#D1D5DB;margin:16px 0}
-.mv .mfoot .in{display:inline-flex;padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-weight:600;font-size:13px;color:#fff}
-.mv .mfoot .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px 16px;padding:28px 0;margin-top:24px;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .c{display:flex;flex-direction:column;gap:10px;font-size:13px;color:#D1D5DB}
-.mv .mfoot .c.full{grid-column:1 / -1}
-.mv .mfoot .c h4{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin-bottom:2px}
-.mv .mfoot .bot{display:flex;flex-direction:column;gap:10px;padding-top:20px;font-size:12px;color:#9CA3AF}
-.mv .mfoot .lk{display:flex;gap:18px}
-.mv .crumb{font-size:12px;color:var(--g500)}
-.mv .lead{font-size:16px;color:var(--g700)}
-.mv .chip{display:inline-block;align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:12px;background:var(--g100);color:var(--g700)}
-.mv .chip.live{background:#E6F4EA;color:#1E6B34}
-.mv .page-title{display:flex;flex-direction:column;gap:14px;padding:28px 20px 28px;background:var(--g50);border-bottom:1px solid var(--g200)}
-.mv .sub{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
-.mv .past{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--g200)}
-.mv .past:last-of-type{border-bottom:1px solid var(--g200)}
-.mv .yr{font-size:13px;font-weight:700;color:var(--navy);width:44px;flex:none}
-.mv .avatar{border-radius:50%;flex:none}
-.mv .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.mv .stats b{display:block;font-size:26px;color:var(--navy)}
-.mv .stats span{font-size:12px}
-.mv .band{display:flex;flex-direction:column;gap:20px;padding:36px 20px}
-.mv .band.dark{background:var(--navy);color:#fff}
-.mv .band.dark .eyebrow{color:var(--g300)}
-.mv .band.dark .img{background:#1F2F55;color:#9CA3AF}
-.mv .btn.light{background:#fff;color:var(--navy);border-color:#fff}
-.mv .search-in{border:1px solid var(--g300);border-radius:20px;padding:12px 16px;font-size:14px;color:var(--g700);background:#fff}
-.mv .pills{display:flex;gap:8px;overflow:hidden}
-.mv .pills a{flex:none;padding:9px 14px;border:1px solid var(--g300);border-radius:20px;font-size:13px;font-weight:500;background:#fff}
-.mv .pills a.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.mv .pc{display:flex;gap:14px;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:14px}
-.mv .pc .ph{width:84px;height:104px;flex:none;border-radius:6px;font-size:11px}
-.mv .pc .tx{display:flex;flex-direction:column;gap:4px;min-width:0}
-.mv .pc .desig{font-size:13px;color:var(--g700)}
-.mv .pc .mail{font-size:13px;color:var(--navy);font-weight:500;word-break:break-all}
-.mv .pc .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.mv .field{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
-.mv .field div{border:1px solid var(--g300);border-radius:6px;padding:13px 14px;font-weight:400;color:var(--g500);background:#fff;min-height:48px}
-.mv .cal{background:#fff;border:1px solid var(--g200);border-radius:8px;padding:14px}
-.mv .cal .g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:12px;text-align:center;margin-top:10px}
-.mv .cal .g div{padding:8px 0;border-radius:4px}
-.mv .cal .g .d{font-weight:700;color:var(--g500);font-size:10px}
-.mv .cal .g .e{background:var(--navy);color:#fff}
-.mv .tbl{border:1px solid var(--g200);border-radius:8px;background:#fff;overflow:hidden}
-.mv .tbl .r{padding:14px;border-top:1px solid var(--g200);display:flex;flex-direction:column;gap:2px}
-.mv .tbl .r:first-child{border-top:0}
-.mv .mfoot{padding:32px 20px 24px}
-.mv .mfoot .acc{border-top:1px solid rgba(255,255,255,.18);margin-top:24px}
-.mv .mfoot .acc .row{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0;border-bottom:1px solid rgba(255,255,255,.18);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff}
-.mv .mfoot .acc .row span+span{font-size:14px;font-weight:400;letter-spacing:0;color:#D1D5DB}
-.mv .mfoot .cta{display:flex;gap:10px;margin-top:20px}
-.mv .mfoot .cta a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-size:14px;font-weight:600;color:#fff}
-.mv .mfoot .cta a.p{background:#fff;color:#0B1B3A;border-color:#fff}
-.mv .mfoot .info{display:flex;flex-direction:column;gap:2px;margin-top:16px;font-size:13px;color:#D1D5DB}
-.mv .mfoot .info span{padding:8px 0}
-.mv .mfoot .bot{flex-direction:row;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .up{width:44px;height:44px;border:1px solid rgba(255,255,255,.5);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;flex:none}
-.mv .mm{display:block}
-.mv .mm summary{list-style:none;cursor:pointer}
-.mv .mm summary::-webkit-details-marker{display:none}
-.mv .mm .mpanel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--g200);box-shadow:0 12px 24px rgba(11,27,58,.12);padding:6px 20px 20px;display:flex;flex-direction:column}
-.mv .mm .mpanel a{padding:15px 0;font-size:17px;font-weight:600;color:var(--navy);border-top:1px solid var(--g200)}
-.mv .mm .mpanel a:first-child{border-top:0}
-.mv .mm .mpanel .btn{margin-top:8px;color:#fff;border-top:1px solid var(--navy)}
-.mv .mm .mpanel .sbox{margin-top:12px;border:1px solid var(--g300);border-radius:20px;padding:12px 16px;font-size:15px;color:var(--g700)}
-.mv .mm[open] .menu i:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.mv .mm[open] .menu i:nth-child(2){opacity:0}
-.mv .mm[open] .menu i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mv .mfoot .acc summary{list-style:none;cursor:pointer}
-.mv .mfoot .acc summary::-webkit-details-marker{display:none}
-.mv .mfoot .acc .pm::before{content:"＋"}
-.mv .mfoot .acc details[open] .pm::before{content:"－"}
-.mv .mfoot .acc .lnks{display:flex;flex-direction:column;border-bottom:1px solid rgba(255,255,255,.18);font-size:14px;color:#D1D5DB}
-.mv .mfoot .acc .lnks a{padding:12px 0}
-.mv .mfoot .acc .row{border-bottom:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .acc details[open] summary.row{border-bottom:0}
-.mv.pg{max-width:none}
-</style>
-</head>
-<body>
-<div class="pg dv">
-<div class="ann"><a href="https://iitk.ac.in" target="_blank" rel="noopener">IIT Kanpur ↗</a><span>[Placeholder] Admissions open for BTech in Space Science &amp; Engineering, 2027 batch &nbsp;<a href="school.html#programs"><b>Learn more →</b></a></span></div>
+      <header
+        class="d-flex gap-64 items-flex-start u-border-bottom-1-solid-g200"
+        style="padding: 56px var(--px) 56px; background: var(--g50)"
+      >
+        <div class="img flex-none rounded-6" style="width: 308px; height: 380px">Photo</div>
+        <div style="flex: 1; display: flex; flex-direction: column; gap: 14px; padding-top: 4px">
+          <!-- prettier-ignore -->
+          <span class="crumb"><a href="index.html">Home</a> / <a href="school.html">School</a> / <a href="school.html#people">People</a> / <a href="faculty.html">Faculty</a> / Full Name</span>
+          <h1 class="text-navy">Full Name</h1>
+          <!-- prettier-ignore -->
+          <p class="lead fs-16">Professor &amp; Centre Head · <a class="link fs-16" href="earth-observation.html">Earth Observation</a>, <a class="link fs-16" href="space-communications-gnc.html">Space Communications &amp; GNC</a>, <a class="link fs-16" href="https://www.iitk.ac.in/space" target="_blank" rel="noopener">Department of SPASE</a></p>
+          <div class="cbox">
+            <div>
+              <span class="l">Email</span>
+              <a class="v" href="mailto:name@iitk.ac.in">name@iitk.ac.in</a>
+            </div>
+            <div>
+              <span class="l">Phone</span>
+              <span class="v">+91 00000 00000</span>
+            </div>
+            <div>
+              <span class="l">Office location</span>
+              <span class="v">Room 000, Building name</span>
+            </div>
+          </div>
+          <div class="d-flex gap-12">
+            <a
+              class="btn fs-14"
+              style="padding: 10px 18px"
+              href="https://www.linkedin.com"
+              target="_blank"
+              rel="noopener"
+            >
+              LinkedIn ↗
+            </a>
+            <a
+              class="btn sec2 fs-14"
+              style="padding: 10px 18px"
+              href="https://scholar.google.com"
+              target="_blank"
+              rel="noopener"
+            >
+              Google Scholar ↗
+            </a>
+          </div>
+        </div>
+      </header>
 
-<nav>
-  <a class="brand" href="index.html"><img src="iitk_logo.png" alt="IIT Kanpur" style="width:52px;height:52px;flex:none;display:block"><span style="width:1px;height:52px;background:var(--g300);flex:none"></span><div class="logo">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-  <div class="nav"><a href="impact.html">Impact</a><a href="community.html">Community</a><a class="on" href="school.html">School</a><a class="btn" href="index.html#join">Join Us</a><div class="search"><i></i>Search</div></div>
-</nav>
-<header style="display:flex;gap:64px;align-items:flex-start;padding:56px var(--px) 56px;background:var(--g50);border-bottom:1px solid var(--g200)">
-  <div class="img" style="width:308px;height:380px;flex:none;border-radius:6px">Photo</div>
-  <div style="flex:1;display:flex;flex-direction:column;gap:14px;padding-top:4px">
-    <span class="crumb"><a href="index.html">Home</a> / <a href="school.html">School</a> / <a href="school.html#people">People</a> / <a href="faculty.html">Faculty</a> / Full Name</span>
-    <h1 style="color:var(--navy)">Full Name</h1>
-    <p class="lead" style="font-size:16px">Professor &amp; Centre Head · <a class="link" style="font-size:16px" href="earth-observation.html">Earth Observation</a>, <a class="link" style="font-size:16px" href="space-communications-gnc.html">Space Communications &amp; GNC</a>, <a class="link" style="font-size:16px" href="https://www.iitk.ac.in/space" target="_blank" rel="noopener">Department of SPASE</a></p>
-    <div class="cbox">
-      <div><span class="l">Email</span><a class="v" href="mailto:name@iitk.ac.in">name@iitk.ac.in</a></div>
-      <div><span class="l">Phone</span><span class="v">+91 00000 00000</span></div>
-      <div><span class="l">Office location</span><span class="v">Room 000, Building name</span></div>
+      <section id="about" class="sec gap-20 p-64-px">
+        <div><h2>About Me</h2></div>
+        <div class="d-flex dir-column gap-14" style="max-width: 860px">
+          <p class="lead fs-16">
+            Placeholder: a free-form introduction written by the faculty member — their background,
+            path to MSTAR, what they work on and what they care about.
+          </p>
+          <p class="lead fs-16">
+            Second paragraph placeholder: teaching philosophy, collaborations or anything else they
+            wish to share.
+          </p>
+        </div>
+      </section>
+
+      <section id="research-interests" class="sec alt gap-20 p-64-px">
+        <div><h2>Research Interests</h2></div>
+        <p class="lead fs-16" style="max-width: 760px">
+          Short paragraph placeholder describing the person’s research focus, current questions and
+          the problems they work on.
+        </p>
+        <div class="d-flex gap-10" style="flex-wrap: wrap">
+          <span
+            class="chip"
+            style="
+              font-size: 13px;
+              padding: 7px 16px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+          <span
+            class="chip"
+            style="
+              font-size: 13px;
+              padding: 7px 16px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+          <span
+            class="chip"
+            style="
+              font-size: 13px;
+              padding: 7px 16px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+          <span
+            class="chip"
+            style="
+              font-size: 13px;
+              padding: 7px 16px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+          <span
+            class="chip"
+            style="
+              font-size: 13px;
+              padding: 7px 16px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+        </div>
+      </section>
+
+      <section id="publications" class="sec gap-20 p-64-px">
+        <div class="hd">
+          <div><h2>Publications</h2></div>
+          <a class="link fs-13" href="https://scholar.google.com" target="_blank" rel="noopener">
+            View all on Google Scholar ↗
+          </a>
+        </div>
+        <div>
+          <div class="pubr">
+            <span class="yr">2026</span>
+            <div class="flex-1">
+              <h3 class="fs-17">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link fs-13" href="404.html">Link ↗</a>
+          </div>
+          <div class="pubr">
+            <span class="yr">2025</span>
+            <div class="flex-1">
+              <h3 class="fs-17">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link fs-13" href="404.html">Link ↗</a>
+          </div>
+          <div class="pubr">
+            <span class="yr">2025</span>
+            <div class="flex-1">
+              <h3 class="fs-17">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link fs-13" href="404.html">Link ↗</a>
+          </div>
+          <div class="pubr">
+            <span class="yr">2024</span>
+            <div class="flex-1">
+              <h3 class="fs-17">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link fs-13" href="404.html">Link ↗</a>
+          </div>
+          <div class="pubr">
+            <span class="yr">2023</span>
+            <div class="flex-1">
+              <h3 class="fs-17">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link fs-13" href="404.html">Link ↗</a>
+          </div>
+        </div>
+        <div>
+          <a class="btn sec2 fs-14" style="padding: 10px 18px" href="404.html">Load more</a>
+        </div>
+      </section>
+
+      <section id="courses" class="sec alt gap-20 p-64-px">
+        <div><h2>Courses</h2></div>
+        <div
+          style="
+            border: 1px solid var(--g200);
+            border-radius: 8px;
+            overflow: hidden;
+            background: #fff;
+          "
+        >
+          <div class="crs h">
+            <span>Code</span>
+            <span>Course</span>
+            <span>Level</span>
+            <span>Semester</span>
+          </div>
+          <div class="crs">
+            <span class="code">XX100</span>
+            <span>Course title placeholder</span>
+            <span>Undergraduate</span>
+            <span>Odd semester</span>
+          </div>
+          <div class="crs">
+            <span class="code">XX200</span>
+            <span>Course title placeholder</span>
+            <span>Postgraduate</span>
+            <span>Even semester</span>
+          </div>
+          <div class="crs">
+            <span class="code">XX300</span>
+            <span>Course title placeholder</span>
+            <span>Undergraduate / PG</span>
+            <span>Odd semester</span>
+          </div>
+          <div class="crs">
+            <span class="code">XX400</span>
+            <span>Course title placeholder</span>
+            <span>Doctoral</span>
+            <span>Even semester</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="phd-students" class="sec gap-20 p-64-px">
+        <div class="hd">
+          <div>
+            <h2>PhDs and Postdocs</h2>
+            <p class="muted mt-8 fs-14">Currently supervising</p>
+          </div>
+          <div class="d-flex items-center gap-18">
+            <div class="cdots" id="phddots"></div>
+            <span class="cbtn" role="button" aria-label="Previous" onclick="phdMove(-1)">←</span>
+            <span class="cbtn" role="button" aria-label="Next" onclick="phdMove(1)">→</span>
+          </div>
+        </div>
+        <div class="car">
+          <div class="track" id="phdtrack">
+            <div class="sc">
+              <div class="img avatar w-84 h-84 fs-12">Photo</div>
+              <h3 class="fs-17 mt-8">PhD Scholar A</h3>
+              <span class="muted">Thesis area placeholder</span>
+              <span class="muted fs-12">Year of joining · YYYY</span>
+            </div>
+            <div class="sc">
+              <div class="img avatar w-84 h-84 fs-12">Photo</div>
+              <h3 class="fs-17 mt-8">PhD Scholar B</h3>
+              <span class="muted">Thesis area placeholder</span>
+              <span class="muted fs-12">Year of joining · YYYY</span>
+            </div>
+            <div class="sc">
+              <div class="img avatar w-84 h-84 fs-12">Photo</div>
+              <h3 class="fs-17 mt-8">PhD Scholar C</h3>
+              <span class="muted">Thesis area placeholder</span>
+              <span class="muted fs-12">Year of joining · YYYY</span>
+            </div>
+            <div class="sc">
+              <div class="img avatar w-84 h-84 fs-12">Photo</div>
+              <h3 class="fs-17 mt-8">PhD Scholar D</h3>
+              <span class="muted">Thesis area placeholder</span>
+              <span class="muted fs-12">Year of joining · YYYY</span>
+            </div>
+            <div class="sc">
+              <div class="img avatar w-84 h-84 fs-12">Photo</div>
+              <h3 class="fs-17 mt-8">PhD Scholar E</h3>
+              <span class="muted">Thesis area placeholder</span>
+              <span class="muted fs-12">Year of joining · YYYY</span>
+            </div>
+            <div class="sc">
+              <div class="img avatar w-84 h-84 fs-12">Photo</div>
+              <h3 class="fs-17 mt-8">PhD Scholar F</h3>
+              <span class="muted">Thesis area placeholder</span>
+              <span class="muted fs-12">Year of joining · YYYY</span>
+            </div>
+            <div class="sc">
+              <div class="img avatar w-84 h-84 fs-12">Photo</div>
+              <h3 class="fs-17 mt-8">PhD Scholar G</h3>
+              <span class="muted">Thesis area placeholder</span>
+              <span class="muted fs-12">Year of joining · YYYY</span>
+            </div>
+            <div class="sc">
+              <div class="img avatar w-84 h-84 fs-12">Photo</div>
+              <h3 class="fs-17 mt-8">PhD Scholar H</h3>
+              <span class="muted">Thesis area placeholder</span>
+              <span class="muted fs-12">Year of joining · YYYY</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="books" class="sec alt gap-20 p-64-px">
+        <div>
+          <h2>Books Published</h2>
+          <p class="muted mt-8 fs-14">Shown only when the person has published books.</p>
+        </div>
+        <div class="bks">
+          <div class="b">
+            <div class="img cv fs-12">Book cover</div>
+            <h3 class="fs-16 mt-6">Book title placeholder</h3>
+            <span class="muted fs-12">Publisher · Year</span>
+          </div>
+          <div class="b">
+            <div class="img cv fs-12">Book cover</div>
+            <h3 class="fs-16 mt-6">Book title placeholder</h3>
+            <span class="muted fs-12">Publisher · Year</span>
+          </div>
+          <div class="b">
+            <div class="img cv fs-12">Book cover</div>
+            <h3 class="fs-16 mt-6">Book title placeholder</h3>
+            <span class="muted fs-12">Publisher · Year</span>
+          </div>
+          <div class="b">
+            <div class="img cv fs-12">Book cover</div>
+            <h3 class="fs-16 mt-6">Book title placeholder</h3>
+            <span class="muted fs-12">Publisher · Year</span>
+          </div>
+        </div>
+      </section>
+
+      <div data-include="footer-desktop"></div>
     </div>
-    <div style="display:flex;gap:12px"><a class="btn" style="padding:10px 18px;font-size:14px" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn sec2" style="padding:10px 18px;font-size:14px" href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar ↗</a></div>
-  </div>
-</header>
 
-<section id="about" class="sec" style="gap:20px;padding:64px var(--px)">
-  <div><h2>About Me</h2></div>
-  <div style="max-width:860px;display:flex;flex-direction:column;gap:14px"><p class="lead" style="font-size:16px">Placeholder: a free-form introduction written by the faculty member — their background, path to MSTAR, what they work on and what they care about.</p><p class="lead" style="font-size:16px">Second paragraph placeholder: teaching philosophy, collaborations or anything else they wish to share.</p></div>
-</section>
+    <!-- ============ Mobile layout (shown at 1023px and below) ============ -->
+    <div class="pg mv">
+      <div data-include="header-mobile"></div>
 
-<section id="research-interests" class="sec alt" style="gap:20px;padding:64px var(--px)">
-  <div><h2>Research Interests</h2></div>
-  <p class="lead" style="font-size:16px;max-width:760px">Short paragraph placeholder describing the person’s research focus, current questions and the problems they work on.</p>
-  <div style="display:flex;flex-wrap:wrap;gap:10px"><span class="chip" style="font-size:13px;padding:7px 16px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span><span class="chip" style="font-size:13px;padding:7px 16px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span><span class="chip" style="font-size:13px;padding:7px 16px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span><span class="chip" style="font-size:13px;padding:7px 16px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span><span class="chip" style="font-size:13px;padding:7px 16px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span></div>
-</section>
+      <header
+        class="d-flex dir-column gap-14 u-border-bottom-1-solid-g200"
+        style="padding: 28px 20px; background: var(--g50)"
+      >
+        <!-- prettier-ignore -->
+        <span class="crumb"><a href="index.html">Home</a> / <a href="school.html">School</a> / <a href="faculty.html">Faculty</a> / Full Name</span>
+        <div class="img rounded-6" style="width: 140px; height: 172px">Photo</div>
+        <h1>Full Name</h1>
+        <!-- prettier-ignore -->
+        <p class="lead fs-15">Professor &amp; Centre Head · <a class="link" href="earth-observation.html">Earth Observation</a>, <a class="link" href="404.html">Space Communications &amp; GNC</a>, <a class="link" href="https://www.iitk.ac.in/space">Dept of SPASE</a></p>
+        <div class="tbl">
+          <div class="r">
+            <span class="eyebrow">Email</span>
+            <a class="link">name@iitk.ac.in</a>
+          </div>
+          <div class="r">
+            <span class="eyebrow">Phone</span>
+            <span>+91 00000 00000</span>
+          </div>
+          <div class="r">
+            <span class="eyebrow">Office location</span>
+            <span>Room 000, Building name</span>
+          </div>
+        </div>
+        <div class="d-flex gap-10">
+          <a class="btn flex-1 fs-14" href="https://www.linkedin.com">LinkedIn ↗</a>
+          <a class="btn sec2 flex-1 fs-14" href="https://scholar.google.com">Google Scholar ↗</a>
+        </div>
+      </header>
+      <div
+        class="pills u-border-bottom-1-solid-g200 bg-fff overflow-hidden"
+        style="padding: 12px 20px; position: sticky; top: 57px; z-index: 40"
+      >
+        <a class="on">About</a>
+        <a>Research</a>
+        <a>Publications</a>
+        <a>Courses</a>
+        <a>PhDs</a>
+        <a>Books</a>
+      </div>
 
-<section id="publications" class="sec" style="gap:20px;padding:64px var(--px)">
-  <div class="hd"><div><h2>Publications</h2></div><a class="link" style="font-size:13px" href="https://scholar.google.com" target="_blank" rel="noopener">View all on Google Scholar ↗</a></div>
-  <div><div class="pubr"><span class="yr">2026</span><div style="flex:1"><h3 style="font-size:17px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" style="font-size:13px" href="404.html">Link ↗</a></div><div class="pubr"><span class="yr">2025</span><div style="flex:1"><h3 style="font-size:17px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" style="font-size:13px" href="404.html">Link ↗</a></div><div class="pubr"><span class="yr">2025</span><div style="flex:1"><h3 style="font-size:17px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" style="font-size:13px" href="404.html">Link ↗</a></div><div class="pubr"><span class="yr">2024</span><div style="flex:1"><h3 style="font-size:17px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" style="font-size:13px" href="404.html">Link ↗</a></div><div class="pubr"><span class="yr">2023</span><div style="flex:1"><h3 style="font-size:17px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" style="font-size:13px" href="404.html">Link ↗</a></div></div>
-  <div><a class="btn sec2" style="padding:10px 18px;font-size:14px" href="404.html">Load more</a></div>
-</section>
+      <section id="about-m" class="sec gap-14">
+        <h2>About Me</h2>
+        <p class="lead">
+          Placeholder: a free-form introduction written by the faculty member: their background,
+          path to MSTAR, what they work on and what they care about.
+        </p>
+        <p class="lead">
+          Second paragraph placeholder: teaching philosophy, collaborations and what they look for
+          in students.
+        </p>
+      </section>
 
-<section id="courses" class="sec alt" style="gap:20px;padding:64px var(--px)">
-  <div><h2>Courses</h2></div>
-  <div style="border:1px solid var(--g200);border-radius:8px;overflow:hidden;background:#fff">
-    <div class="crs h"><span>Code</span><span>Course</span><span>Level</span><span>Semester</span></div>
-    <div class="crs"><span class="code">XX100</span><span>Course title placeholder</span><span>Undergraduate</span><span>Odd semester</span></div><div class="crs"><span class="code">XX200</span><span>Course title placeholder</span><span>Postgraduate</span><span>Even semester</span></div><div class="crs"><span class="code">XX300</span><span>Course title placeholder</span><span>Undergraduate / PG</span><span>Odd semester</span></div><div class="crs"><span class="code">XX400</span><span>Course title placeholder</span><span>Doctoral</span><span>Even semester</span></div>
-  </div>
-</section>
+      <section id="research-interests-m" class="sec alt gap-14">
+        <h2>Research Interests</h2>
+        <p class="lead">
+          Short paragraph placeholder describing the person’s research focus, current questions and
+          the problems they work on.
+        </p>
+        <div class="d-flex gap-8" style="flex-wrap: wrap">
+          <span
+            style="
+              font-size: 13px;
+              padding: 7px 14px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+          <span
+            style="
+              font-size: 13px;
+              padding: 7px 14px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+          <span
+            style="
+              font-size: 13px;
+              padding: 7px 14px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+          <span
+            style="
+              font-size: 13px;
+              padding: 7px 14px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+          <span
+            style="
+              font-size: 13px;
+              padding: 7px 14px;
+              border-radius: 20px;
+              background: #fff;
+              border: 1px solid var(--g300);
+              font-weight: 500;
+            "
+          >
+            Interest area
+          </span>
+        </div>
+      </section>
 
-<section id="phd-students" class="sec" style="gap:20px;padding:64px var(--px)">
-  <div class="hd"><div><h2>PhDs and Postdocs</h2><p class="muted" style="margin-top:8px;font-size:14px">Currently supervising</p></div>
-    <div style="display:flex;align-items:center;gap:18px"><div class="cdots" id="phddots"></div><span class="cbtn" role="button" aria-label="Previous" onclick="phdMove(-1)">←</span><span class="cbtn" role="button" aria-label="Next" onclick="phdMove(1)">→</span></div></div>
-  <div class="car"><div class="track" id="phdtrack"><div class="sc"><div class="img avatar" style="width:84px;height:84px;font-size:12px">Photo</div><h3 style="font-size:17px;margin-top:8px">PhD Scholar A</h3><span class="muted">Thesis area placeholder</span><span class="muted" style="font-size:12px">Year of joining · YYYY</span></div><div class="sc"><div class="img avatar" style="width:84px;height:84px;font-size:12px">Photo</div><h3 style="font-size:17px;margin-top:8px">PhD Scholar B</h3><span class="muted">Thesis area placeholder</span><span class="muted" style="font-size:12px">Year of joining · YYYY</span></div><div class="sc"><div class="img avatar" style="width:84px;height:84px;font-size:12px">Photo</div><h3 style="font-size:17px;margin-top:8px">PhD Scholar C</h3><span class="muted">Thesis area placeholder</span><span class="muted" style="font-size:12px">Year of joining · YYYY</span></div><div class="sc"><div class="img avatar" style="width:84px;height:84px;font-size:12px">Photo</div><h3 style="font-size:17px;margin-top:8px">PhD Scholar D</h3><span class="muted">Thesis area placeholder</span><span class="muted" style="font-size:12px">Year of joining · YYYY</span></div><div class="sc"><div class="img avatar" style="width:84px;height:84px;font-size:12px">Photo</div><h3 style="font-size:17px;margin-top:8px">PhD Scholar E</h3><span class="muted">Thesis area placeholder</span><span class="muted" style="font-size:12px">Year of joining · YYYY</span></div><div class="sc"><div class="img avatar" style="width:84px;height:84px;font-size:12px">Photo</div><h3 style="font-size:17px;margin-top:8px">PhD Scholar F</h3><span class="muted">Thesis area placeholder</span><span class="muted" style="font-size:12px">Year of joining · YYYY</span></div><div class="sc"><div class="img avatar" style="width:84px;height:84px;font-size:12px">Photo</div><h3 style="font-size:17px;margin-top:8px">PhD Scholar G</h3><span class="muted">Thesis area placeholder</span><span class="muted" style="font-size:12px">Year of joining · YYYY</span></div><div class="sc"><div class="img avatar" style="width:84px;height:84px;font-size:12px">Photo</div><h3 style="font-size:17px;margin-top:8px">PhD Scholar H</h3><span class="muted">Thesis area placeholder</span><span class="muted" style="font-size:12px">Year of joining · YYYY</span></div></div></div>
-</section>
+      <section id="publications-m" class="sec gap-14">
+        <div class="hd"><h2>Publications</h2></div>
+        <div>
+          <div class="past items-flex-start">
+            <span class="yr">2026</span>
+            <div class="flex-1">
+              <h3 class="fs-15">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link" href="404.html">Link ↗</a>
+          </div>
+          <div class="past items-flex-start">
+            <span class="yr">2025</span>
+            <div class="flex-1">
+              <h3 class="fs-15">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link" href="404.html">Link ↗</a>
+          </div>
+          <div class="past items-flex-start">
+            <span class="yr">2025</span>
+            <div class="flex-1">
+              <h3 class="fs-15">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link" href="404.html">Link ↗</a>
+          </div>
+          <div class="past items-flex-start">
+            <span class="yr">2024</span>
+            <div class="flex-1">
+              <h3 class="fs-15">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link" href="404.html">Link ↗</a>
+          </div>
+          <div class="past items-flex-start">
+            <span class="yr">2023</span>
+            <div class="flex-1">
+              <h3 class="fs-15">Publication title placeholder that can run to two lines</h3>
+              <span class="muted fs-13">Authors · Journal / Conference</span>
+            </div>
+            <a class="link" href="404.html">Link ↗</a>
+          </div>
+        </div>
+        <a class="btn sec2" href="404.html">Load more ▾</a>
+        <a class="btn sec2" href="https://scholar.google.com">View all on Google Scholar ↗</a>
+      </section>
 
-<section id="books" class="sec alt" style="gap:20px;padding:64px var(--px)">
-  <div><h2>Books Published</h2><p class="muted" style="margin-top:8px;font-size:14px">Shown only when the person has published books.</p></div>
-  <div class="bks"><div class="b"><div class="img cv" style="font-size:12px">Book cover</div><h3 style="font-size:16px;margin-top:6px">Book title placeholder</h3><span class="muted" style="font-size:12px">Publisher · Year</span></div><div class="b"><div class="img cv" style="font-size:12px">Book cover</div><h3 style="font-size:16px;margin-top:6px">Book title placeholder</h3><span class="muted" style="font-size:12px">Publisher · Year</span></div><div class="b"><div class="img cv" style="font-size:12px">Book cover</div><h3 style="font-size:16px;margin-top:6px">Book title placeholder</h3><span class="muted" style="font-size:12px">Publisher · Year</span></div><div class="b"><div class="img cv" style="font-size:12px">Book cover</div><h3 style="font-size:16px;margin-top:6px">Book title placeholder</h3><span class="muted" style="font-size:12px">Publisher · Year</span></div></div>
-</section>
+      <section id="courses-m" class="sec alt gap-14">
+        <h2>Courses</h2>
+        <div class="tbl">
+          <div class="r">
+            <span class="fw-700 text-navy">XX100</span>
+            <span>Course title placeholder</span>
+            <span class="muted fs-13">Undergraduate · Odd semester</span>
+          </div>
+          <div class="r">
+            <span class="fw-700 text-navy">XX200</span>
+            <span>Course title placeholder</span>
+            <span class="muted fs-13">Postgraduate · Even semester</span>
+          </div>
+          <div class="r">
+            <span class="fw-700 text-navy">XX300</span>
+            <span>Course title placeholder</span>
+            <span class="muted fs-13">Undergraduate / PG · Odd semester</span>
+          </div>
+          <div class="r">
+            <span class="fw-700 text-navy">XX400</span>
+            <span>Course title placeholder</span>
+            <span class="muted fs-13">Doctoral · Even semester</span>
+          </div>
+        </div>
+      </section>
 
+      <section id="phd-students-m" class="sec gap-14">
+        <div class="hd">
+          <h2>PhDs and Postdocs</h2>
+          <p class="muted">Currently supervising</p>
+        </div>
+        <div class="d-grid gap-12" style="grid-template-columns: 1fr 1fr">
+          <div class="box items-center text-center p-16">
+            <div class="img avatar w-64 h-64 fs-10">Photo</div>
+            <h3 class="fs-15">PhD Scholar A</h3>
+            <span class="muted fs-12">Thesis area placeholder</span>
+            <span class="muted fs-11">Joined YYYY</span>
+          </div>
+          <div class="box items-center text-center p-16">
+            <div class="img avatar w-64 h-64 fs-10">Photo</div>
+            <h3 class="fs-15">PhD Scholar B</h3>
+            <span class="muted fs-12">Thesis area placeholder</span>
+            <span class="muted fs-11">Joined YYYY</span>
+          </div>
+          <div class="box items-center text-center p-16">
+            <div class="img avatar w-64 h-64 fs-10">Photo</div>
+            <h3 class="fs-15">PhD Scholar C</h3>
+            <span class="muted fs-12">Thesis area placeholder</span>
+            <span class="muted fs-11">Joined YYYY</span>
+          </div>
+          <div class="box items-center text-center p-16">
+            <div class="img avatar w-64 h-64 fs-10">Photo</div>
+            <h3 class="fs-15">PhD Scholar D</h3>
+            <span class="muted fs-12">Thesis area placeholder</span>
+            <span class="muted fs-11">Joined YYYY</span>
+          </div>
+        </div>
+        <div class="d-flex justify-space-between items-center">
+          <div class="dots">
+            <i></i>
+            <i></i>
+          </div>
+          <div class="arr">
+            <span>←</span>
+            <span>→</span>
+          </div>
+        </div>
+      </section>
 
+      <section id="books-m" class="sec alt gap-14">
+        <div>
+          <h2>Books Published</h2>
+          <p class="muted mt-6">Shown only when the person has published books.</p>
+        </div>
+        <div class="d-grid gap-14" style="grid-template-columns: 1fr 1fr">
+          <div class="card gap-6">
+            <div class="img rounded-4 fs-11" style="height: 150px">Book cover</div>
+            <h3 class="fs-14">Book title placeholder</h3>
+            <span class="muted fs-12">Publisher · Year</span>
+          </div>
+          <div class="card gap-6">
+            <div class="img rounded-4 fs-11" style="height: 150px">Book cover</div>
+            <h3 class="fs-14">Book title placeholder</h3>
+            <span class="muted fs-12">Publisher · Year</span>
+          </div>
+          <div class="card gap-6">
+            <div class="img rounded-4 fs-11" style="height: 150px">Book cover</div>
+            <h3 class="fs-14">Book title placeholder</h3>
+            <span class="muted fs-12">Publisher · Year</span>
+          </div>
+          <div class="card gap-6">
+            <div class="img rounded-4 fs-11" style="height: 150px">Book cover</div>
+            <h3 class="fs-14">Book title placeholder</h3>
+            <span class="muted fs-12">Publisher · Year</span>
+          </div>
+        </div>
+      </section>
 
-
-
-
-
-<footer class="mfoot">
-  <div class="top">
-    <div class="b">
-      <a class="bl" href="index.html"><div class="lg">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-      <div class="ct"><span>IIT Kanpur, Kanpur 208016</span><span>mstar@iitk.ac.in</span><span>+91 00000 00000</span></div>
-      <a class="in" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <div data-include="footer-mobile"></div>
     </div>
-    <div class="c"><h4>Impact</h4><a href="impact.html#research-centres">Research Centres</a><a href="impact.html#lab-to-orbit">Lab to Orbit Missions</a><a href="impact.html#publications">Publications</a><a href="impact.html#startups">Innovation &amp; Startups</a><a href="impact.html#data">Data &amp; Open Resources</a></div>
-    <div class="c"><h4>Community</h4><a href="community.html#news">News</a><a href="community.html#events">Events</a><a href="community.html#partners">Partnerships &amp; Outreach</a><a href="antariksh-stemporium.html">Antariksh STEMporium</a><a href="partner-with-us.html">Partner With Us</a><a href="https://iitk.ac.in/dora/greaterthanus/">Give Back</a></div>
-    <div class="c"><h4>School</h4><a href="school.html#programs">Academic Programs</a><a href="school.html#people">People</a><a href="https://www.iitk.ac.in/space" target="_blank" rel="noopener">Department of SPASE</a><a href="school.html">About MSTAR</a><a href="partner-with-us.html">Join Us</a></div>
-  </div>
-  <div class="bot">
-    <div class="cp">© YYYY MSTAR, IIT Kanpur. All rights reserved.</div>
-    <div class="lk"><a href="404.html">Privacy</a><a href="404.html">Sitemap</a></div>
-  </div>
-</footer>
-</div>
-<div class="pg mv">
-<div class="ann"><a href="https://iitk.ac.in" target="_blank" rel="noopener">IIT Kanpur ↗</a><span>[Placeholder] Admissions open for BTech in Space Science &amp; Engineering, 2027 batch <a href="school.html#programs"><b>Learn more →</b></a></span></div>
 
-<nav>
-  <a class="brand" href="index.html"><img src="iitk_logo.png" alt="IIT Kanpur" style="width:36px;height:36px;flex:none;display:block"><span style="width:1px;height:36px;background:var(--g300);flex:none"></span><div class="logo">Logo</div><div><small>Millennium school of<br>Space Technology<br>And Research</small></div></a>
-  <details class="mm"><summary class="menu"><i></i><i></i><i></i></summary><div class="mpanel"><a href="impact.html">Impact</a><a href="community.html">Community</a><a href="school.html">School</a><a class="btn" href="index.html#join">Join Us</a><div class="sbox">Search</div></div></details>
-</nav>
-
-<header style="display:flex;flex-direction:column;gap:14px;padding:28px 20px;background:var(--g50);border-bottom:1px solid var(--g200)">
-  <span class="crumb"><a href="index.html">Home</a> / <a href="school.html">School</a> / <a href="faculty.html">Faculty</a> / Full Name</span>
-  <div class="img" style="width:140px;height:172px;border-radius:6px">Photo</div>
-  <h1>Full Name</h1>
-  <p class="lead" style="font-size:15px">Professor &amp; Centre Head · <a class="link" href="earth-observation.html">Earth Observation</a>, <a class="link" href="404.html">Space Communications &amp; GNC</a>, <a class="link" href="https://www.iitk.ac.in/space">Dept of SPASE</a></p>
-  <div class="tbl"><div class="r"><span class="eyebrow">Email</span><a class="link">name@iitk.ac.in</a></div><div class="r"><span class="eyebrow">Phone</span><span>+91 00000 00000</span></div><div class="r"><span class="eyebrow">Office location</span><span>Room 000, Building name</span></div></div>
-  <div style="display:flex;gap:10px"><a class="btn" style="flex:1;font-size:14px" href="https://www.linkedin.com">LinkedIn ↗</a><a class="btn sec2" style="flex:1;font-size:14px" href="https://scholar.google.com">Google Scholar ↗</a></div>
-</header>
-<div class="pills" style="padding:12px 20px;border-bottom:1px solid var(--g200);background:#fff;position:sticky;top:57px;z-index:40;overflow:hidden"><a class="on">About</a><a>Research</a><a>Publications</a><a>Courses</a><a>PhDs</a><a>Books</a></div>
-
-<section id="about-m" class="sec" style="gap:14px">
-  <h2>About Me</h2>
-  <p class="lead">Placeholder: a free-form introduction written by the faculty member: their background, path to MSTAR, what they work on and what they care about.</p>
-  <p class="lead">Second paragraph placeholder: teaching philosophy, collaborations and what they look for in students.</p>
-</section>
-
-<section id="research-interests-m" class="sec alt" style="gap:14px">
-  <h2>Research Interests</h2>
-  <p class="lead">Short paragraph placeholder describing the person’s research focus, current questions and the problems they work on.</p>
-  <div style="display:flex;flex-wrap:wrap;gap:8px"><span style="font-size:13px;padding:7px 14px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span><span style="font-size:13px;padding:7px 14px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span><span style="font-size:13px;padding:7px 14px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span><span style="font-size:13px;padding:7px 14px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span><span style="font-size:13px;padding:7px 14px;border-radius:20px;background:#fff;border:1px solid var(--g300);font-weight:500">Interest area</span></div>
-</section>
-
-<section id="publications-m" class="sec" style="gap:14px">
-  <div class="hd"><h2>Publications</h2></div>
-  <div><div class="past" style="align-items:flex-start"><span class="yr">2026</span><div style="flex:1"><h3 style="font-size:15px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" href="404.html">Link ↗</a></div><div class="past" style="align-items:flex-start"><span class="yr">2025</span><div style="flex:1"><h3 style="font-size:15px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" href="404.html">Link ↗</a></div><div class="past" style="align-items:flex-start"><span class="yr">2025</span><div style="flex:1"><h3 style="font-size:15px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" href="404.html">Link ↗</a></div><div class="past" style="align-items:flex-start"><span class="yr">2024</span><div style="flex:1"><h3 style="font-size:15px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" href="404.html">Link ↗</a></div><div class="past" style="align-items:flex-start"><span class="yr">2023</span><div style="flex:1"><h3 style="font-size:15px">Publication title placeholder that can run to two lines</h3><span class="muted" style="font-size:13px">Authors · Journal / Conference</span></div><a class="link" href="404.html">Link ↗</a></div></div>
-  <a class="btn sec2" href="404.html">Load more ▾</a>
-  <a class="btn sec2" href="https://scholar.google.com">View all on Google Scholar ↗</a>
-</section>
-
-<section id="courses-m" class="sec alt" style="gap:14px">
-  <h2>Courses</h2>
-  <div class="tbl"><div class="r"><span style="font-weight:700;color:var(--navy)">XX100</span><span>Course title placeholder</span><span class="muted" style="font-size:13px">Undergraduate · Odd semester</span></div><div class="r"><span style="font-weight:700;color:var(--navy)">XX200</span><span>Course title placeholder</span><span class="muted" style="font-size:13px">Postgraduate · Even semester</span></div><div class="r"><span style="font-weight:700;color:var(--navy)">XX300</span><span>Course title placeholder</span><span class="muted" style="font-size:13px">Undergraduate / PG · Odd semester</span></div><div class="r"><span style="font-weight:700;color:var(--navy)">XX400</span><span>Course title placeholder</span><span class="muted" style="font-size:13px">Doctoral · Even semester</span></div></div>
-</section>
-
-<section id="phd-students-m" class="sec" style="gap:14px">
-  <div class="hd"><h2>PhDs and Postdocs</h2><p class="muted">Currently supervising</p></div>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div class="box" style="align-items:center;text-align:center;padding:16px"><div class="img avatar" style="width:64px;height:64px;font-size:10px">Photo</div><h3 style="font-size:15px">PhD Scholar A</h3><span class="muted" style="font-size:12px">Thesis area placeholder</span><span class="muted" style="font-size:11px">Joined YYYY</span></div><div class="box" style="align-items:center;text-align:center;padding:16px"><div class="img avatar" style="width:64px;height:64px;font-size:10px">Photo</div><h3 style="font-size:15px">PhD Scholar B</h3><span class="muted" style="font-size:12px">Thesis area placeholder</span><span class="muted" style="font-size:11px">Joined YYYY</span></div><div class="box" style="align-items:center;text-align:center;padding:16px"><div class="img avatar" style="width:64px;height:64px;font-size:10px">Photo</div><h3 style="font-size:15px">PhD Scholar C</h3><span class="muted" style="font-size:12px">Thesis area placeholder</span><span class="muted" style="font-size:11px">Joined YYYY</span></div><div class="box" style="align-items:center;text-align:center;padding:16px"><div class="img avatar" style="width:64px;height:64px;font-size:10px">Photo</div><h3 style="font-size:15px">PhD Scholar D</h3><span class="muted" style="font-size:12px">Thesis area placeholder</span><span class="muted" style="font-size:11px">Joined YYYY</span></div></div>
-  <div style="display:flex;justify-content:space-between;align-items:center"><div class="dots"><i></i><i></i></div><div class="arr"><span>←</span><span>→</span></div></div>
-</section>
-
-<section id="books-m" class="sec alt" style="gap:14px">
-  <div><h2>Books Published</h2><p class="muted" style="margin-top:6px">Shown only when the person has published books.</p></div>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px"><div class="card" style="gap:6px"><div class="img" style="height:150px;border-radius:4px;font-size:11px">Book cover</div><h3 style="font-size:14px">Book title placeholder</h3><span class="muted" style="font-size:12px">Publisher · Year</span></div><div class="card" style="gap:6px"><div class="img" style="height:150px;border-radius:4px;font-size:11px">Book cover</div><h3 style="font-size:14px">Book title placeholder</h3><span class="muted" style="font-size:12px">Publisher · Year</span></div><div class="card" style="gap:6px"><div class="img" style="height:150px;border-radius:4px;font-size:11px">Book cover</div><h3 style="font-size:14px">Book title placeholder</h3><span class="muted" style="font-size:12px">Publisher · Year</span></div><div class="card" style="gap:6px"><div class="img" style="height:150px;border-radius:4px;font-size:11px">Book cover</div><h3 style="font-size:14px">Book title placeholder</h3><span class="muted" style="font-size:12px">Publisher · Year</span></div></div>
-</section>
-
-<footer class="mfoot">
-  <a class="bl" href="index.html"><div class="lg">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-  <div class="info" style="margin:16px 0 0"><div style="display:flex;flex-wrap:wrap;align-items:center;gap:0"><span style="padding:8px 14px 8px 0">✉ mstar@iitk.ac.in</span><span style="width:1px;height:18px;background:rgba(255,255,255,.4);flex:none"></span><span style="padding:8px 0 8px 14px">☎ +91 00000 00000</span></div><span style="padding:4px 0">⌖ IIT Kanpur, Kanpur 208016</span></div>
-  <div class="cta" style="margin-top:12px;margin-bottom:0"><a class="p" href="partner-with-us.html">Partner with us</a><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a></div>
-  <div class="acc">
-    <details open><summary class="row"><span>Impact</span><span class="pm"></span></summary><div class="lnks"><a href="impact.html#research-centres">Research Centres</a><a href="impact.html#lab-to-orbit">Lab to Orbit Missions</a><a href="impact.html#publications">Publications</a><a href="impact.html#startups">Innovation &amp; Startups</a><a href="impact.html#data">Data &amp; Open Resources</a></div></details>
-    <details><summary class="row"><span>Community</span><span class="pm"></span></summary><div class="lnks"><a href="community.html#news">News</a><a href="community.html#events">Events</a><a href="community.html#partners">Partnerships &amp; Outreach</a><a href="antariksh-stemporium.html">Antariksh STEMporium</a><a href="partner-with-us.html">Partner With Us</a><a href="https://iitk.ac.in/dora/greaterthanus/" target="_blank" rel="noopener">Give Back</a></div></details>
-    <details><summary class="row"><span>School</span><span class="pm"></span></summary><div class="lnks"><a href="school.html#programs">Academic Programs</a><a href="school.html#people">People</a><a href="https://www.iitk.ac.in/space" target="_blank" rel="noopener">Department of SPASE</a><a href="school.html">About MSTAR</a><a href="partner-with-us.html">Join Us</a></div></details>
-  </div>
-  <div class="bot"><div><div>© YYYY MSTAR, IIT Kanpur.</div><div style="margin-top:4px">All rights reserved.</div><div class="lk" style="margin-top:10px"><a href="404.html">Privacy</a><a href="404.html">Sitemap</a></div></div><div class="up">↑</div></div>
-</footer>
-</div>
-<script src="site.js"></script>
-</body>
+    <script src="assets/js/partials.js"></script>
+    <script src="assets/js/include.js"></script>
+    <script src="assets/js/site.js"></script>
+  </body>
 </html>

@@ -1,407 +1,516 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>MSTAR | Millennium School of Space Technology and Research</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
-<style>
-:root{--navy:#0B1B3A;--g50:#F9FAFB;--g100:#F3F4F6;--g200:#E5E7EB;--g300:#D1D5DB;--g500:#6B7280;--g700:#374151;--g900:#111827;--px:max(32px,calc((100% - 1200px)/2))}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fff}
-.mv{display:none}
-@media (min-width:1024px){html{scroll-padding-top:140px}}
-@media (max-width:1023px){.dv{display:none}.mv{display:block}html{scroll-padding-top:70px}}
+  <head>
+    <meta charset="utf-8" />
+    <title>MSTAR | Millennium School of Space Technology and Research</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/desktop.css" />
+    <link rel="stylesheet" href="assets/css/mobile.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+  </head>
+  <body class="page-index">
+    <!-- ============ Desktop layout (shown above 1023px) ============ -->
+    <div class="pg dv">
+      <div data-include="header-desktop"></div>
 
-/* ===== Desktop layout (shown above 1023px) ===== */
-.dv.pg{font-family:Inter,system-ui,sans-serif;color:var(--g900);background:#fff;width:1440px;margin:0 auto;font-size:16px;line-height:1.4}
-.dv .sec{padding:80px var(--px);display:flex;flex-direction:column;gap:40px}
-.dv .alt{background:var(--g100)}
-.dv .dark{background:var(--navy);color:#fff}
-.dv .row{display:flex;gap:24px}
-.dv .row>*{flex:1}
-.dv .hd{display:flex;justify-content:space-between;align-items:flex-end}
-.dv .eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--g500);text-transform:uppercase}
-.dv .dark .eyebrow{color:var(--g300)}
-.dv h2{font-size:36px;font-weight:700;line-height:1.15}
-.dv h3{font-size:20px;font-weight:600}
-.dv .link{font-size:15px;font-weight:600;color:var(--navy)}
-.dv .dark .link{color:#fff}
-.dv .muted{color:var(--g500);font-size:14px}
-.dv .dark .muted{color:var(--g300)}
-.dv .img{background:var(--g200);color:var(--g500);font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;text-align:center}
-.dv .dark .img{background:#1F2F55;color:#9CA3AF}
-.dv .btn{display:inline-block;padding:14px 24px;border-radius:6px;font-weight:600;font-size:15px;background:var(--navy);color:#fff;border:1px solid var(--navy)}
-.dv .btn.sec2{background:transparent;color:var(--navy)}
-.dv .btn.light{background:#fff;color:var(--navy);border-color:#fff}
-.dv .btn.ol{background:transparent;color:#fff;border-color:#fff}
-.dv .ann{background:var(--navy);color:#fff;padding:12px var(--px);display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:500}
-.dv nav{display:flex;justify-content:space-between;align-items:center;padding:18px var(--px);border-bottom:1px solid var(--g200)}
-.dv .ann{position:sticky;top:0;z-index:51;height:44px}
-.dv nav{position:sticky;top:44px;z-index:50;background:#fff}
-.dv .brand{display:flex;gap:12px;align-items:center}
-.dv .logo{width:52px;height:52px;flex:none;border-radius:50%;background:var(--g300);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--g700)}
-.dv .brand small{font-size:14px;font-weight:700;color:var(--navy);line-height:1.25}
-.dv .nav{display:flex;gap:36px;align-items:center;font-weight:500}
-.dv .nav .btn{padding:10px 20px}
-.dv .search{border:1px solid var(--g300);border-radius:20px;padding:9px 14px;font-size:14px;display:flex;gap:8px;align-items:center;color:var(--g700)}
-.dv .search i{width:14px;height:14px;border:2px solid var(--g700);border-radius:50%}
-.dv .hero{display:flex;gap:64px;align-items:center;padding:68px var(--px) 58px;background:var(--g50);border-bottom:1px solid var(--g200)}
-.dv .hero>*{flex:1}
-.dv .hero h1{font-size:52px;line-height:1.15;color:var(--navy);margin:24px 0}
-.dv .ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
-.dv .dots{display:flex;gap:8px}
-.dv .dots i{width:10px;height:10px;border-radius:50%;background:var(--g300)}
-.dv .dots i:first-child{background:var(--navy)}
-.dv .arr{display:flex;gap:10px}
-.dv .arr span{width:36px;height:36px;border:1px solid var(--g300);border-radius:50%;display:flex;align-items:center;justify-content:center}
-.dv .study{display:flex;justify-content:space-between;align-items:center;padding:56px var(--px);gap:48px}
-.dv .card{display:flex;flex-direction:column;gap:14px}
-.dv .box{background:#fff;border:1px solid var(--g200);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:14px}
-.dv .ic{width:48px;height:48px;border-radius:8px;background:var(--g200)}
-.dv .ev{display:flex;gap:20px;align-items:center;padding:18px 0;border-top:1px solid var(--g200)}
-.dv .ev:last-child{border-bottom:1px solid var(--g200)}
-.dv .date{width:68px;height:68px;background:var(--g100);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:22px;color:var(--navy)}
-.dv .date small{font-size:11px;color:var(--g500);font-weight:600}
-.dv .tile{display:flex;gap:20px;align-items:center;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:20px}
-.dv .tile .img{width:140px;height:120px;flex:none}
-.dv .join{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
-.dv .join .row{width:100%;margin-top:16px}
-.dv .jc{border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:12px;align-items:center}
-.dv .note{position:fixed;right:12px;top:12px;background:#111827;color:#fff;font-size:11px;padding:4px 8px;border-radius:4px;opacity:.7}
-.dv a{color:inherit;text-decoration:none}
-.dv a.link:hover,.dv .mfoot a:hover,.dv .nav a:hover{text-decoration:underline}
-.dv .ip{padding:56px var(--px);display:flex;flex-direction:column;gap:28px;background:var(--g100);font-family:Inter,system-ui,sans-serif}
-.dv .ip .h{display:flex;justify-content:space-between;align-items:center}
-.dv .ip h2{font-size:28px;font-weight:700;color:#111827}
-.dv .ip .ar{display:flex;gap:10px}
-.dv .ip .ar span{width:36px;height:36px;border:1px solid #D1D5DB;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;color:#374151}
-.dv .ip .track{display:flex;gap:20px}
-.dv .ip .logo-ph{flex:1;height:84px;background:#fff;border:1px solid #E5E7EB;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#6B7280;font-size:13px;font-weight:500}
-.dv .ip .dots{display:flex;gap:8px;justify-content:center}
-.dv .ip .dots i{width:8px;height:8px;border-radius:50%;background:#D1D5DB}
-.dv .ip .dots i:first-child{background:#0B1B3A}
-.dv .mfoot{background:#0B1B3A;color:#fff;padding:64px var(--px) 28px;font-family:Inter,system-ui,sans-serif}
-.dv .mfoot .top{display:flex;gap:64px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.18)}
-.dv .mfoot .b{flex:1.4;display:flex;flex-direction:column;gap:16px}
-.dv .mfoot .bl{display:flex;gap:12px;align-items:center}
-.dv .mfoot .lg{width:52px;height:52px;flex:none;aspect-ratio:1/1;border-radius:50%;background:#374151;display:flex;align-items:center;justify-content:center;font-size:11px;color:#D1D5DB}
-.dv .mfoot b.w{font-size:22px;display:block;line-height:1.1}
-.dv .mfoot small{font-size:16px;font-weight:600;color:#fff;line-height:1.3}
-.dv .mfoot .ct{display:flex;flex-direction:column;gap:8px;font-size:14px;color:#D1D5DB}
-.dv .mfoot .c{flex:1;display:flex;flex-direction:column;gap:12px;font-size:14px;color:#D1D5DB}
-.dv .mfoot .c h4{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin-bottom:4px}
-.dv .mfoot .in{display:inline-flex;padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-weight:600;font-size:13px;color:#fff;align-self:flex-start}
-.dv .mfoot .bot{display:flex;justify-content:space-between;padding-top:24px;font-size:13px;color:#9CA3AF}
-.dv .mfoot .bot{align-items:center;padding-top:28px}
-.dv .mfoot .bot span+span{margin-left:0}
-.dv .mfoot .bl2{display:flex;flex-direction:column;gap:18px}
-.dv .mfoot .soc{display:flex;gap:12px}
-.dv .mfoot .soc span{width:40px;height:40px;border:1.5px solid #fff;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;font-weight:700}
-.dv .mfoot .cp{font-size:14px;color:#D1D5DB}
-.dv .mfoot .lk{display:flex;gap:20px;font-size:13px;color:#9CA3AF}
-.dv .mfoot .rt{display:flex;gap:40px;align-items:flex-end}
-.dv .mfoot .tools{display:flex;flex-direction:column;gap:12px;align-items:flex-end}
-.dv .mfoot .tools .r{display:flex;gap:10px}
-.dv .mfoot .bx{border:1px solid rgba(255,255,255,.7);padding:11px 16px;font-size:14px;color:#fff;line-height:1}
-.dv .mfoot .bx.act{background:#F5A800;border-color:#F5A800;color:#0B1B3A;font-weight:700}
-.dv .mfoot .bx.on{background:#fff;color:#0B1B3A;font-weight:600;border-color:#fff}
-.dv .mfoot .up{width:44px;height:44px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff}
-.dv.pg{width:100%;max-width:none}
-@media (max-width:1180px){
-.dv .nav{gap:24px}
-.dv .nav .btn,.dv .nav .search{white-space:nowrap}
-.dv nav{gap:20px}
-}
-/* ===== Mobile layout (shown at 1023px and below) ===== */
-.mv.pg{font-family:Inter,system-ui,sans-serif;color:var(--g900);background:#fff;width:100%;max-width:480px;margin:0 auto;font-size:15px;line-height:1.45}
-.mv a{color:inherit;text-decoration:none}
-.mv .sec{padding:40px 20px;display:flex;flex-direction:column;gap:24px}
-.mv .alt{background:var(--g100)}
-.mv .stack{display:flex;flex-direction:column;gap:14px}
-.mv .hd{display:flex;flex-direction:column;gap:6px}
-.mv .hd .link{margin-top:2px}
-.mv .eyebrow{font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--g500);text-transform:uppercase}
-.mv h1{font-size:32px;line-height:1.15;color:var(--navy);font-weight:700}
-.mv h2{font-size:26px;font-weight:700;line-height:1.15}
-.mv h3{font-size:17px;font-weight:600;line-height:1.3}
-.mv .link{font-size:14px;font-weight:600;color:var(--navy)}
-.mv .muted{color:var(--g500);font-size:14px}
-.mv .img{background:var(--g200);color:var(--g500);font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;text-align:center}
-.mv .btn{display:flex;justify-content:center;align-items:center;padding:14px 20px;border-radius:6px;font-weight:600;font-size:15px;background:var(--navy);color:#fff;border:1px solid var(--navy);min-height:48px}
-.mv .btn.sec2{background:transparent;color:var(--navy)}
-.mv .ann{background:var(--navy);color:#fff;padding:10px 20px;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:500;line-height:1.35}
-.mv nav{position:sticky;top:0;z-index:50;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--g200)}
-.mv .brand{display:flex;gap:8px;align-items:center;min-width:0}
-.mv .logo{width:36px;height:36px;flex:none;border-radius:50%;background:var(--g300);display:flex;align-items:center;justify-content:center;font-size:8px;color:var(--g700)}
-.mv .brand small{font-size:11px;font-weight:700;color:var(--navy);line-height:1.25;display:block}
-.mv .menu{width:44px;height:44px;flex:none;display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:center}
-.mv .menu i{display:block;width:22px;height:2px;background:var(--navy);border-radius:1px}
-.mv .hero{display:flex;flex-direction:column;gap:24px;padding:32px 20px 28px;background:var(--g50);border-bottom:1px solid var(--g200)}
-.mv .ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
-.mv .dots{display:flex;gap:8px}
-.mv .dots i{width:8px;height:8px;border-radius:50%;background:var(--g300)}
-.mv .dots i:first-child{background:var(--navy)}
-.mv .arr{display:flex;gap:10px}
-.mv .arr span{width:36px;height:36px;border:1px solid var(--g300);border-radius:50%;display:flex;align-items:center;justify-content:center}
-.mv .box{background:#fff;border:1px solid var(--g200);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:10px}
-.mv .card{display:flex;flex-direction:column;gap:10px}
-.mv .ev{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--g200)}
-.mv .ev:last-child{border-bottom:1px solid var(--g200)}
-.mv .date{width:56px;height:56px;flex:none;background:var(--g100);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:19px;color:var(--navy)}
-.mv .date small{font-size:10px;color:var(--g500);font-weight:600}
-.mv .tile{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--g200);border-radius:8px;padding:14px}
-.mv .tile .img{width:84px;height:84px;flex:none;font-size:11px}
-.mv .join{align-items:center;text-align:center;background:#fff}
-.mv .join .box{width:100%;align-items:center}
-.mv .ip{padding:36px 20px;display:flex;flex-direction:column;gap:20px;background:var(--g100)}
-.mv .ip h2{text-align:center;font-size:24px}
-.mv .ip .track{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mv .ip .logo-ph{height:68px;background:#fff;border:1px solid var(--g200);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--g500);font-size:12px;font-weight:500}
-.mv .mfoot{background:#0B1B3A;color:#fff;padding:40px 20px 24px}
-.mv .mfoot .bl{display:flex;gap:10px;align-items:center}
-.mv .mfoot .lg{width:40px;height:40px;flex:none;border-radius:50%;background:#374151;display:flex;align-items:center;justify-content:center;font-size:9px;color:#D1D5DB}
-.mv .mfoot small{font-size:13px;font-weight:600;color:#fff;line-height:1.3}
-.mv .mfoot .ct{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#D1D5DB;margin:16px 0}
-.mv .mfoot .in{display:inline-flex;padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-weight:600;font-size:13px;color:#fff}
-.mv .mfoot .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px 16px;padding:28px 0;margin-top:24px;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .c{display:flex;flex-direction:column;gap:10px;font-size:13px;color:#D1D5DB}
-.mv .mfoot .c.full{grid-column:1 / -1}
-.mv .mfoot .c h4{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin-bottom:2px}
-.mv .mfoot .bot{display:flex;flex-direction:column;gap:10px;padding-top:20px;font-size:12px;color:#9CA3AF}
-.mv .mfoot .lk{display:flex;gap:18px}
-.mv .mfoot{padding:32px 20px 24px}
-.mv .mfoot .acc{border-top:1px solid rgba(255,255,255,.18);margin-top:24px}
-.mv .mfoot .acc .row{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0;border-bottom:1px solid rgba(255,255,255,.18);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff}
-.mv .mfoot .acc .row span+span{font-size:14px;font-weight:400;letter-spacing:0;color:#D1D5DB}
-.mv .mfoot .cta{display:flex;gap:10px;margin-top:20px}
-.mv .mfoot .cta a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border:1px solid rgba(255,255,255,.4);border-radius:6px;font-size:14px;font-weight:600;color:#fff}
-.mv .mfoot .cta a.p{background:#fff;color:#0B1B3A;border-color:#fff}
-.mv .mfoot .info{display:flex;flex-direction:column;gap:2px;margin-top:16px;font-size:13px;color:#D1D5DB}
-.mv .mfoot .info span{padding:8px 0}
-.mv .mfoot .bot{flex-direction:row;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .up{width:44px;height:44px;border:1px solid rgba(255,255,255,.5);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;flex:none}
-.mv .mm{display:block}
-.mv .mm summary{list-style:none;cursor:pointer}
-.mv .mm summary::-webkit-details-marker{display:none}
-.mv .mm .mpanel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--g200);box-shadow:0 12px 24px rgba(11,27,58,.12);padding:6px 20px 20px;display:flex;flex-direction:column}
-.mv .mm .mpanel a{padding:15px 0;font-size:17px;font-weight:600;color:var(--navy);border-top:1px solid var(--g200)}
-.mv .mm .mpanel a:first-child{border-top:0}
-.mv .mm .mpanel .btn{margin-top:8px;color:#fff;border-top:1px solid var(--navy)}
-.mv .mm .mpanel .sbox{margin-top:12px;border:1px solid var(--g300);border-radius:20px;padding:12px 16px;font-size:15px;color:var(--g700)}
-.mv .mm[open] .menu i:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.mv .mm[open] .menu i:nth-child(2){opacity:0}
-.mv .mm[open] .menu i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mv .mfoot .acc summary{list-style:none;cursor:pointer}
-.mv .mfoot .acc summary::-webkit-details-marker{display:none}
-.mv .mfoot .acc .pm::before{content:"＋"}
-.mv .mfoot .acc details[open] .pm::before{content:"－"}
-.mv .mfoot .acc .lnks{display:flex;flex-direction:column;border-bottom:1px solid rgba(255,255,255,.18);font-size:14px;color:#D1D5DB}
-.mv .mfoot .acc .lnks a{padding:12px 0}
-.mv .mfoot .acc .row{border-bottom:1px solid rgba(255,255,255,.18)}
-.mv .mfoot .acc details[open] summary.row{border-bottom:0}
-.mv.pg{max-width:none}
-</style>
-</head>
-<body>
-<div class="pg dv">
-<div class="ann"><a href="https://iitk.ac.in" target="_blank" rel="noopener">IIT Kanpur ↗</a><span>[Placeholder] Admissions open for BTech in Space Science &amp; Engineering, 2027 batch &nbsp;<a href="school.html#programs"><b>Learn more →</b></a></span></div>
+      <header class="hero">
+        <div>
+          <h1>Vision statement goes here — two to three lines</h1>
+          <p class="fs-18 text-g700 mb-24">
+            Supporting line: one or two sentences expanding on the vision, the mission of MSTAR and
+            its lab-to-orbit ambition.
+          </p>
+          <div class="d-flex gap-12">
+            <a class="btn" href="impact.html">Explore Impact</a>
+            <a class="btn sec2" href="school.html#programs">Join Us</a>
+          </div>
+        </div>
+        <div>
+          <div class="img h-360">Hero image / Carousel slide</div>
+          <div class="ctrl">
+            <div class="dots">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+            <div class="arr">
+              <span>←</span>
+              <span>→</span>
+            </div>
+          </div>
+        </div>
+      </header>
 
-<nav>
-  <a class="brand" href="index.html"><img src="iitk_logo.png" alt="IIT Kanpur" style="width:52px;height:52px;flex:none;display:block"><span style="width:1px;height:52px;background:var(--g300);flex:none"></span><div class="logo">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-  <div class="nav"><a href="impact.html">Impact</a><a href="community.html">Community</a><a href="school.html">School</a><a class="btn" href="index.html#join">Join Us</a><div class="search"><i></i>Search</div></div>
-</nav>
+      <section class="sec alt">
+        <div class="hd">
+          <div>
+            <div class="eyebrow">Research &amp; Innovations</div>
+            <h2>Impact</h2>
+          </div>
+          <a class="link" href="impact.html">Explore Impact →</a>
+        </div>
+        <div class="row">
+          <div class="box">
+            <h3>Research Centers</h3>
+            <p class="muted">
+              Eight translational research centers across space applications, systems and science.
+            </p>
+            <a class="link" href="impact.html#research-centres">Learn more →</a>
+          </div>
+          <div class="box">
+            <h3>Lab to Orbit Missions</h3>
+            <p class="muted">
+              Flagship missions taking MSTAR research from the laboratory to space.
+            </p>
+            <a class="link" href="impact.html#lab-to-orbit">Learn more →</a>
+          </div>
+          <div class="box">
+            <h3>Publications</h3>
+            <p class="muted">Papers, IP and research highlights.</p>
+            <a class="link" href="impact.html#publications">Learn more →</a>
+          </div>
+          <div class="box">
+            <h3>Innovation &amp; Startups</h3>
+            <p class="muted">Prototypes, translation and space startups.</p>
+            <a class="link" href="impact.html#startups">Learn more →</a>
+          </div>
+        </div>
+      </section>
 
-<header class="hero">
-  <div>
-    <h1>Vision statement goes here — two to three lines</h1>
-    <p style="font-size:18px;color:var(--g700);margin-bottom:24px">Supporting line: one or two sentences expanding on the vision, the mission of MSTAR and its lab-to-orbit ambition.</p>
-    <div style="display:flex;gap:12px"><a class="btn" href="impact.html">Explore Impact</a><a class="btn sec2" href="school.html#programs">Join Us</a></div>
-  </div>
-  <div>
-    <div class="img" style="height:360px">Hero image / Carousel slide</div>
-    <div class="ctrl"><div class="dots"><i></i><i></i><i></i><i></i></div><div class="arr"><span>←</span><span>→</span></div></div>
-  </div>
-</header>
+      <section class="sec" style="gap: 56px">
+        <div class="hd">
+          <div>
+            <div class="eyebrow">News &amp; Events</div>
+            <h2>Community</h2>
+          </div>
+        </div>
+        <div>
+          <div class="d-flex justify-space-between items-baseline" style="margin-bottom: 16px">
+            <h3 class="fs-24">Latest News</h3>
+            <a class="link" href="community.html#news">View all news →</a>
+          </div>
+          <div class="row">
+            <div class="card">
+              <div class="img" style="height: 220px">News image</div>
+              <span class="eyebrow">Category · DD MMM YYYY</span>
+              <h3>News story headline placeholder that can run to two lines</h3>
+              <p class="muted">
+                Short excerpt placeholder text, one to two lines summarising the story.
+              </p>
+            </div>
+            <div class="card">
+              <div class="img" style="height: 220px">News image</div>
+              <span class="eyebrow">Category · DD MMM YYYY</span>
+              <h3>News story headline placeholder that can run to two lines</h3>
+              <p class="muted">
+                Short excerpt placeholder text, one to two lines summarising the story.
+              </p>
+            </div>
+            <div class="card">
+              <div class="img" style="height: 220px">News image</div>
+              <span class="eyebrow">Category · DD MMM YYYY</span>
+              <h3>News story headline placeholder that can run to two lines</h3>
+              <p class="muted">
+                Short excerpt placeholder text, one to two lines summarising the story.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex items-flex-start" style="gap: 56px">
+          <div style="flex: 1.7">
+            <div class="d-flex justify-space-between items-baseline" style="margin-bottom: 16px">
+              <h3 class="fs-24">Recent Events</h3>
+              <a class="link" href="community.html#events">View all events →</a>
+            </div>
+            <div class="ev">
+              <div class="date">
+                DD
+                <small>MON</small>
+              </div>
+              <div class="flex-1">
+                <h3 class="fs-17">Event / announcement title placeholder</h3>
+                <span class="muted">Venue or format · Time</span>
+              </div>
+              →
+            </div>
+            <div class="ev">
+              <div class="date">
+                DD
+                <small>MON</small>
+              </div>
+              <div class="flex-1">
+                <h3 class="fs-17">Event / announcement title placeholder</h3>
+                <span class="muted">Venue or format · Time</span>
+              </div>
+              →
+            </div>
+            <div class="ev">
+              <div class="date">
+                DD
+                <small>MON</small>
+              </div>
+              <div class="flex-1">
+                <h3 class="fs-17">Event / announcement title placeholder</h3>
+                <span class="muted">Venue or format · Time</span>
+              </div>
+              →
+            </div>
+          </div>
+          <div class="card flex-1">
+            <div class="img" style="height: 240px">Community spotlight image</div>
+            <span class="eyebrow">Spotlight · Alumni / Faculty / Students</span>
+            <h3 style="font-size: 22px">Featured community story headline placeholder</h3>
+          </div>
+        </div>
+      </section>
 
-<section class="sec alt">
-  <div class="hd"><div><div class="eyebrow">Research &amp; Innovations</div><h2>Impact</h2></div><a class="link" href="impact.html">Explore Impact →</a></div>
-  <div class="row">
-    <div class="box"><h3>Research Centers</h3><p class="muted">Eight translational research centers across space applications, systems and science.</p><a class="link" href="impact.html#research-centres">Learn more →</a></div>
-    <div class="box"><h3>Lab to Orbit Missions</h3><p class="muted">Flagship missions taking MSTAR research from the laboratory to space.</p><a class="link" href="impact.html#lab-to-orbit">Learn more →</a></div>
-    <div class="box"><h3>Publications</h3><p class="muted">Papers, IP and research highlights.</p><a class="link" href="impact.html#publications">Learn more →</a></div>
-    <div class="box"><h3>Innovation &amp; Startups</h3><p class="muted">Prototypes, translation and space startups.</p><a class="link" href="impact.html#startups">Learn more →</a></div>
-  </div>
-</section>
+      <section class="sec alt">
+        <div class="hd">
+          <div>
+            <div class="eyebrow">People &amp; Programs</div>
+            <h2>School</h2>
+          </div>
+          <a class="link" href="school.html">Explore School →</a>
+        </div>
+        <div class="row">
+          <div class="tile">
+            <div class="img">Image</div>
+            <div>
+              <h3>Academic Programs</h3>
+              <p class="muted" style="margin: 8px 0">
+                BTech in Space Science &amp; Engineering, MTech, PhD and Postdoc programs.
+              </p>
+              <a class="link" href="school.html#programs">Learn more →</a>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="img">Image</div>
+            <div>
+              <h3>People</h3>
+              <p class="muted" style="margin: 8px 0">Faculty, Researchers and Academic advisors.</p>
+              <a class="link" href="school.html#people">Learn more →</a>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="tile">
+            <div class="img">Image</div>
+            <div>
+              <h3>Department of SPASE</h3>
+              <p class="muted" style="margin: 8px 0">
+                Space, Planetary &amp; Astronomical Sciences &amp; Engineering.
+              </p>
+              <a class="link" href="school.html#department">Learn more →</a>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="img">Image</div>
+            <div>
+              <h3>About MSTAR</h3>
+              <p class="muted" style="margin: 8px 0">
+                The school’s vision and objectives, research, academics, partnerships &amp;
+                leadership.
+              </p>
+              <a class="link" href="school.html">Learn more →</a>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<section class="sec" style="gap:56px">
-  <div class="hd"><div><div class="eyebrow">News &amp; Events</div><h2>Community</h2></div></div>
-  <div>
-    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px"><h3 style="font-size:24px">Latest News</h3><a class="link" href="community.html#news">View all news →</a></div>
-    <div class="row">
-      <div class="card"><div class="img" style="height:220px">News image</div><span class="eyebrow">Category · DD MMM YYYY</span><h3>News story headline placeholder that can run to two lines</h3><p class="muted">Short excerpt placeholder text, one to two lines summarising the story.</p></div>
-      <div class="card"><div class="img" style="height:220px">News image</div><span class="eyebrow">Category · DD MMM YYYY</span><h3>News story headline placeholder that can run to two lines</h3><p class="muted">Short excerpt placeholder text, one to two lines summarising the story.</p></div>
-      <div class="card"><div class="img" style="height:220px">News image</div><span class="eyebrow">Category · DD MMM YYYY</span><h3>News story headline placeholder that can run to two lines</h3><p class="muted">Short excerpt placeholder text, one to two lines summarising the story.</p></div>
+      <section id="join" class="sec join bg-fff">
+        <h2>Join Us</h2>
+        <p class="fs-18 text-g700 maxw-640">
+          Placeholder copy inviting faculty, researchers, students, industry partners and alumni to
+          be part of MSTAR.
+        </p>
+        <div class="row text-center">
+          <div class="box items-center">
+            <h3>Faculty &amp; Researchers</h3>
+            <p class="muted">Open positions and research roles.</p>
+            <a class="btn" href="index.html#join">Join Us</a>
+          </div>
+          <div class="box items-center">
+            <h3>Students</h3>
+            <p class="muted">Programs, admissions and fellowships.</p>
+            <a class="btn" href="school.html#programs">Explore Programs</a>
+          </div>
+          <div class="box items-center">
+            <h3>Industry</h3>
+            <p class="muted">Sponsored projects, IP development &amp; Placements</p>
+            <a class="btn" href="partner-with-us.html">Partner With Us</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="ip">
+        <div class="h justify-center"><h2 class="text-center">Partners</h2></div>
+        <div class="track">
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+        </div>
+        <div class="d-flex justify-center items-center gap-20">
+          <div class="ar"><span>←</span></div>
+          <div class="dots">
+            <i></i>
+            <i></i>
+            <i></i>
+          </div>
+          <div class="ar"><span>→</span></div>
+        </div>
+      </section>
+
+      <div data-include="footer-desktop"></div>
     </div>
-  </div>
-  <div style="display:flex;gap:56px;align-items:flex-start">
-    <div style="flex:1.7">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px"><h3 style="font-size:24px">Recent Events</h3><a class="link" href="community.html#events">View all events →</a></div>
-      <div class="ev"><div class="date">DD<small>MON</small></div><div style="flex:1"><h3 style="font-size:17px">Event / announcement title placeholder</h3><span class="muted">Venue or format · Time</span></div>→</div>
-      <div class="ev"><div class="date">DD<small>MON</small></div><div style="flex:1"><h3 style="font-size:17px">Event / announcement title placeholder</h3><span class="muted">Venue or format · Time</span></div>→</div>
-      <div class="ev"><div class="date">DD<small>MON</small></div><div style="flex:1"><h3 style="font-size:17px">Event / announcement title placeholder</h3><span class="muted">Venue or format · Time</span></div>→</div>
+
+    <!-- ============ Mobile layout (shown at 1023px and below) ============ -->
+    <div class="pg mv">
+      <div data-include="header-mobile"></div>
+
+      <header class="hero">
+        <div class="stack gap-16">
+          <h1>Vision statement goes here, two to three lines</h1>
+          <p class="fs-16 text-g700">
+            Supporting line: one or two sentences expanding on the vision, the mission of MSTAR and
+            its lab-to-orbit ambition.
+          </p>
+          <div class="stack gap-10">
+            <a class="btn" href="impact.html">Explore Impact</a>
+            <a class="btn sec2" href="school.html#programs">Join Us</a>
+          </div>
+        </div>
+        <div>
+          <div class="img rounded-6" style="height: 220px">Hero image / Carousel slide</div>
+          <div class="ctrl">
+            <div class="dots">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+            <div class="arr">
+              <span>←</span>
+              <span>→</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="sec alt">
+        <div class="hd">
+          <div class="eyebrow">Research &amp; Innovations</div>
+          <h2>Impact</h2>
+        </div>
+        <div class="stack">
+          <div class="box">
+            <h3>Research Centers</h3>
+            <p class="muted">
+              Eight translational research centers across space applications, systems and science.
+            </p>
+            <a class="link" href="impact.html#research-centres">Learn more →</a>
+          </div>
+          <div class="box">
+            <h3>Lab to Orbit Missions</h3>
+            <p class="muted">
+              Flagship missions taking MSTAR research from the laboratory to space.
+            </p>
+            <a class="link" href="impact.html#lab-to-orbit">Learn more →</a>
+          </div>
+          <div class="box">
+            <h3>Publications</h3>
+            <p class="muted">Papers, IP and research highlights.</p>
+            <a class="link" href="impact.html#publications">Learn more →</a>
+          </div>
+          <div class="box">
+            <h3>Innovation &amp; Startups</h3>
+            <p class="muted">Prototypes, translation and space startups.</p>
+            <a class="link" href="impact.html#startups">Learn more →</a>
+          </div>
+        </div>
+        <a class="btn sec2" href="impact.html">Explore Impact →</a>
+      </section>
+
+      <section class="sec gap-32">
+        <div class="hd">
+          <div class="eyebrow">News &amp; Events</div>
+          <h2>Community</h2>
+        </div>
+        <div class="card">
+          <div class="img h-200 rounded-6">Community spotlight image</div>
+          <span class="eyebrow">Spotlight · Alumni / Faculty / Students</span>
+          <h3 style="font-size: 19px">Featured community story headline placeholder</h3>
+        </div>
+        <div class="stack gap-18">
+          <div class="d-flex justify-space-between items-baseline">
+            <h3 class="fs-20">Latest News</h3>
+          </div>
+          <div class="card">
+            <div class="img h-180 rounded-6">News image</div>
+            <span class="eyebrow">Category · DD MMM YYYY</span>
+            <h3>News story headline placeholder that can run to two lines</h3>
+            <p class="muted">
+              Short excerpt placeholder text, one to two lines summarising the story.
+            </p>
+          </div>
+          <div class="card">
+            <div class="img h-180 rounded-6">News image</div>
+            <span class="eyebrow">Category · DD MMM YYYY</span>
+            <h3>News story headline placeholder that can run to two lines</h3>
+            <p class="muted">
+              Short excerpt placeholder text, one to two lines summarising the story.
+            </p>
+          </div>
+          <div class="dots justify-center" style="margin-top: 2px">
+            <i></i>
+            <i></i>
+            <i></i>
+          </div>
+          <a class="btn sec2" href="community.html">View all news ▾</a>
+        </div>
+        <div class="stack gap-6">
+          <div class="d-flex justify-space-between items-baseline" style="margin-bottom: 6px">
+            <h3 class="fs-20">Recent Events</h3>
+          </div>
+          <div class="ev">
+            <div class="date">
+              DD
+              <small>MON</small>
+            </div>
+            <div class="flex-1">
+              <h3 class="fs-15">Event / announcement title placeholder</h3>
+              <span class="muted fs-13">Venue or format · Time</span>
+            </div>
+            →
+          </div>
+          <div class="ev">
+            <div class="date">
+              DD
+              <small>MON</small>
+            </div>
+            <div class="flex-1">
+              <h3 class="fs-15">Event / announcement title placeholder</h3>
+              <span class="muted fs-13">Venue or format · Time</span>
+            </div>
+            →
+          </div>
+          <div class="ev">
+            <div class="date">
+              DD
+              <small>MON</small>
+            </div>
+            <div class="flex-1">
+              <h3 class="fs-15">Event / announcement title placeholder</h3>
+              <span class="muted fs-13">Venue or format · Time</span>
+            </div>
+            →
+          </div>
+          <div style="margin-top: 10px">
+            <a class="btn sec2" href="community.html#events">View all events ▾</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec alt">
+        <div class="hd">
+          <div class="eyebrow">People &amp; Programs</div>
+          <h2>School</h2>
+        </div>
+        <div class="stack">
+          <div class="tile">
+            <div class="img">Image</div>
+            <div>
+              <h3>Academic Programs</h3>
+              <p class="muted m-4-0 fs-13">
+                BTech in Space Science &amp; Engineering, MTech, PhD and Postdoc programs.
+              </p>
+              <a class="link" href="school.html#programs">Learn more →</a>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="img">Image</div>
+            <div>
+              <h3>People</h3>
+              <p class="muted m-4-0 fs-13">Faculty, Researchers and Academic advisors.</p>
+              <a class="link" href="school.html#people">Learn more →</a>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="img">Image</div>
+            <div>
+              <h3>Department of SPASE</h3>
+              <p class="muted m-4-0 fs-13">
+                Space, Planetary &amp; Astronomical Sciences &amp; Engineering.
+              </p>
+              <a class="link" href="school.html#department">Learn more →</a>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="img">Image</div>
+            <div>
+              <h3>About MSTAR</h3>
+              <p class="muted m-4-0 fs-13">
+                The school’s vision and objectives, research, academics, partnerships &amp;
+                leadership.
+              </p>
+              <a class="link" href="school.html">Learn more →</a>
+            </div>
+          </div>
+        </div>
+        <a class="btn sec2" href="school.html">Explore School →</a>
+      </section>
+
+      <section id="join-m" class="sec join">
+        <h2>Join Us</h2>
+        <p class="fs-16 text-g700">
+          Placeholder copy inviting faculty, researchers, students, industry partners and alumni to
+          be part of MSTAR.
+        </p>
+        <div class="stack w-100pct">
+          <div class="box">
+            <h3>Faculty &amp; Researchers</h3>
+            <p class="muted">Open positions and research roles.</p>
+            <a class="btn w-100pct" href="partner-with-us.html">Join Us</a>
+          </div>
+          <div class="box">
+            <h3>Students</h3>
+            <p class="muted">Programs, admissions and fellowships.</p>
+            <a class="btn w-100pct" href="school.html#programs">Explore Programs</a>
+          </div>
+          <div class="box">
+            <h3>Industry</h3>
+            <p class="muted">Sponsored projects, IP development &amp; Placements</p>
+            <a class="btn w-100pct" href="partner-with-us.html">Partner With Us</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="ip">
+        <h2>Partners</h2>
+        <div class="track">
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+          <div class="logo-ph">Partner logo</div>
+        </div>
+      </section>
+
+      <div data-include="footer-mobile"></div>
     </div>
-    <div style="flex:1" class="card"><div class="img" style="height:240px">Community spotlight image</div><span class="eyebrow">Spotlight · Alumni / Faculty / Students</span><h3 style="font-size:22px">Featured community story headline placeholder</h3></div>
-  </div>
-</section>
 
-<section class="sec alt">
-  <div class="hd"><div><div class="eyebrow">People &amp; Programs</div><h2>School</h2></div><a class="link" href="school.html">Explore School →</a></div>
-  <div class="row">
-    <div class="tile"><div class="img">Image</div><div><h3>Academic Programs</h3><p class="muted" style="margin:8px 0">BTech in Space Science &amp; Engineering, MTech, PhD and Postdoc programs.</p><a class="link" href="school.html#programs">Learn more →</a></div></div>
-    <div class="tile"><div class="img">Image</div><div><h3>People</h3><p class="muted" style="margin:8px 0">Faculty, Researchers and Academic advisors.</p><a class="link" href="school.html#people">Learn more →</a></div></div>
-  </div>
-  <div class="row">
-    <div class="tile"><div class="img">Image</div><div><h3>Department of SPASE</h3><p class="muted" style="margin:8px 0">Space, Planetary &amp; Astronomical Sciences &amp; Engineering.</p><a class="link" href="school.html#department">Learn more →</a></div></div>
-    <div class="tile"><div class="img">Image</div><div><h3>About MSTAR</h3><p class="muted" style="margin:8px 0">The school’s vision and objectives, research, academics, partnerships &amp; leadership.</p><a class="link" href="school.html">Learn more →</a></div></div>
-  </div>
-</section>
-
-
-
-<section id="join" class="sec join" style="background:#fff">
-  <h2>Join Us</h2>
-  <p style="font-size:18px;color:var(--g700);max-width:640px">Placeholder copy inviting faculty, researchers, students, industry partners and alumni to be part of MSTAR.</p>
-  <div class="row" style="text-align:center">
-    <div class="box" style="align-items:center"><h3>Faculty &amp; Researchers</h3><p class="muted">Open positions and research roles.</p><a class="btn" href="index.html#join">Join Us</a></div>
-    <div class="box" style="align-items:center"><h3>Students</h3><p class="muted">Programs, admissions and fellowships.</p><a class="btn" href="school.html#programs">Explore Programs</a></div>
-    <div class="box" style="align-items:center"><h3>Industry</h3><p class="muted">Sponsored projects, IP development &amp; Placements</p><a class="btn" href="partner-with-us.html">Partner With Us</a></div>
-  </div>
-</section>
-
-
-
-<section class="ip">
-  <div class="h" style="justify-content:center"><h2 style="text-align:center">Partners</h2></div>
-  <div class="track">
-    <div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div>
-  </div>
-  <div style="display:flex;justify-content:center;align-items:center;gap:20px"><div class="ar"><span>←</span></div><div class="dots"><i></i><i></i><i></i></div><div class="ar"><span>→</span></div></div>
-</section>
-
-
-
-
-
-
-<footer class="mfoot">
-  <div class="top">
-    <div class="b">
-      <a class="bl" href="index.html"><div class="lg">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-      <div class="ct"><span>IIT Kanpur, Kanpur 208016</span><span>mstar@iitk.ac.in</span><span>+91 00000 00000</span></div>
-      <a class="in" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a>
-    </div>
-    <div class="c"><h4>Impact</h4><a href="impact.html#research-centres">Research Centres</a><a href="impact.html#lab-to-orbit">Lab to Orbit Missions</a><a href="impact.html#publications">Publications</a><a href="impact.html#startups">Innovation &amp; Startups</a><a href="impact.html#data">Data &amp; Open Resources</a></div>
-    <div class="c"><h4>Community</h4><a href="community.html#news">News</a><a href="community.html#events">Events</a><a href="community.html#partners">Partnerships &amp; Outreach</a><a href="antariksh-stemporium.html">Antariksh STEMporium</a><a href="partner-with-us.html">Partner With Us</a><a href="https://iitk.ac.in/dora/greaterthanus/">Give Back</a></div>
-    <div class="c"><h4>School</h4><a href="school.html#programs">Academic Programs</a><a href="school.html#people">People</a><a href="https://www.iitk.ac.in/space" target="_blank" rel="noopener">Department of SPASE</a><a href="school.html">About MSTAR</a><a href="partner-with-us.html">Join Us</a></div>
-  </div>
-  <div class="bot">
-    <div class="cp">© YYYY MSTAR, IIT Kanpur. All rights reserved.</div>
-    <div class="lk"><a href="404.html">Privacy</a><a href="404.html">Sitemap</a></div>
-  </div>
-</footer>
-</div>
-<div class="pg mv">
-<div class="ann"><a href="https://iitk.ac.in" target="_blank" rel="noopener">IIT Kanpur ↗</a><span>[Placeholder] Admissions open for BTech in Space Science &amp; Engineering, 2027 batch <a href="school.html#programs"><b>Learn more →</b></a></span></div>
-
-<nav>
-  <a class="brand" href="index.html"><img src="iitk_logo.png" alt="IIT Kanpur" style="width:36px;height:36px;flex:none;display:block"><span style="width:1px;height:36px;background:var(--g300);flex:none"></span><div class="logo">Logo</div><div><small>Millennium school of<br>Space Technology<br>And Research</small></div></a>
-  <details class="mm"><summary class="menu"><i></i><i></i><i></i></summary><div class="mpanel"><a href="impact.html">Impact</a><a href="community.html">Community</a><a href="school.html">School</a><a class="btn" href="index.html#join">Join Us</a><div class="sbox">Search</div></div></details>
-</nav>
-
-<header class="hero">
-  <div class="stack" style="gap:16px">
-    <h1>Vision statement goes here, two to three lines</h1>
-    <p style="font-size:16px;color:var(--g700)">Supporting line: one or two sentences expanding on the vision, the mission of MSTAR and its lab-to-orbit ambition.</p>
-    <div class="stack" style="gap:10px"><a class="btn" href="impact.html">Explore Impact</a><a class="btn sec2" href="school.html#programs">Join Us</a></div>
-  </div>
-  <div>
-    <div class="img" style="height:220px;border-radius:6px">Hero image / Carousel slide</div>
-    <div class="ctrl"><div class="dots"><i></i><i></i><i></i><i></i></div><div class="arr"><span>←</span><span>→</span></div></div>
-  </div>
-</header>
-
-<section class="sec alt">
-  <div class="hd"><div class="eyebrow">Research &amp; Innovations</div><h2>Impact</h2></div>
-  <div class="stack">
-    <div class="box"><h3>Research Centers</h3><p class="muted">Eight translational research centers across space applications, systems and science.</p><a class="link" href="impact.html#research-centres">Learn more →</a></div>
-    <div class="box"><h3>Lab to Orbit Missions</h3><p class="muted">Flagship missions taking MSTAR research from the laboratory to space.</p><a class="link" href="impact.html#lab-to-orbit">Learn more →</a></div>
-    <div class="box"><h3>Publications</h3><p class="muted">Papers, IP and research highlights.</p><a class="link" href="impact.html#publications">Learn more →</a></div>
-    <div class="box"><h3>Innovation &amp; Startups</h3><p class="muted">Prototypes, translation and space startups.</p><a class="link" href="impact.html#startups">Learn more →</a></div>
-  </div>
-  <a class="btn sec2" href="impact.html">Explore Impact →</a>
-</section>
-
-<section class="sec" style="gap:32px">
-  <div class="hd"><div class="eyebrow">News &amp; Events</div><h2>Community</h2></div>
-  <div class="card"><div class="img" style="height:200px;border-radius:6px">Community spotlight image</div><span class="eyebrow">Spotlight · Alumni / Faculty / Students</span><h3 style="font-size:19px">Featured community story headline placeholder</h3></div>
-  <div class="stack" style="gap:18px">
-    <div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="font-size:20px">Latest News</h3></div>
-    <div class="card"><div class="img" style="height:180px;border-radius:6px">News image</div><span class="eyebrow">Category · DD MMM YYYY</span><h3>News story headline placeholder that can run to two lines</h3><p class="muted">Short excerpt placeholder text, one to two lines summarising the story.</p></div>
-    <div class="card"><div class="img" style="height:180px;border-radius:6px">News image</div><span class="eyebrow">Category · DD MMM YYYY</span><h3>News story headline placeholder that can run to two lines</h3><p class="muted">Short excerpt placeholder text, one to two lines summarising the story.</p></div>
-    <div class="dots" style="justify-content:center;margin-top:2px"><i></i><i></i><i></i></div>
-    <a class="btn sec2" href="community.html">View all news ▾</a>
-  </div>
-  <div class="stack" style="gap:6px">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px"><h3 style="font-size:20px">Recent Events</h3></div>
-    <div class="ev"><div class="date">DD<small>MON</small></div><div style="flex:1"><h3 style="font-size:15px">Event / announcement title placeholder</h3><span class="muted" style="font-size:13px">Venue or format · Time</span></div>→</div>
-    <div class="ev"><div class="date">DD<small>MON</small></div><div style="flex:1"><h3 style="font-size:15px">Event / announcement title placeholder</h3><span class="muted" style="font-size:13px">Venue or format · Time</span></div>→</div>
-    <div class="ev"><div class="date">DD<small>MON</small></div><div style="flex:1"><h3 style="font-size:15px">Event / announcement title placeholder</h3><span class="muted" style="font-size:13px">Venue or format · Time</span></div>→</div>
-    <div style="margin-top:10px"><a class="btn sec2" href="community.html#events">View all events ▾</a></div>
-  </div>
-</section>
-
-<section class="sec alt">
-  <div class="hd"><div class="eyebrow">People &amp; Programs</div><h2>School</h2></div>
-  <div class="stack">
-    <div class="tile"><div class="img">Image</div><div><h3>Academic Programs</h3><p class="muted" style="margin:4px 0;font-size:13px">BTech in Space Science &amp; Engineering, MTech, PhD and Postdoc programs.</p><a class="link" href="school.html#programs">Learn more →</a></div></div>
-    <div class="tile"><div class="img">Image</div><div><h3>People</h3><p class="muted" style="margin:4px 0;font-size:13px">Faculty, Researchers and Academic advisors.</p><a class="link" href="school.html#people">Learn more →</a></div></div>
-    <div class="tile"><div class="img">Image</div><div><h3>Department of SPASE</h3><p class="muted" style="margin:4px 0;font-size:13px">Space, Planetary &amp; Astronomical Sciences &amp; Engineering.</p><a class="link" href="school.html#department">Learn more →</a></div></div>
-    <div class="tile"><div class="img">Image</div><div><h3>About MSTAR</h3><p class="muted" style="margin:4px 0;font-size:13px">The school’s vision and objectives, research, academics, partnerships &amp; leadership.</p><a class="link" href="school.html">Learn more →</a></div></div>
-  </div>
-  <a class="btn sec2" href="school.html">Explore School →</a>
-</section>
-
-<section id="join-m" class="sec join">
-  <h2>Join Us</h2>
-  <p style="font-size:16px;color:var(--g700)">Placeholder copy inviting faculty, researchers, students, industry partners and alumni to be part of MSTAR.</p>
-  <div class="stack" style="width:100%">
-    <div class="box"><h3>Faculty &amp; Researchers</h3><p class="muted">Open positions and research roles.</p><a class="btn" style="width:100%" href="partner-with-us.html">Join Us</a></div>
-    <div class="box"><h3>Students</h3><p class="muted">Programs, admissions and fellowships.</p><a class="btn" style="width:100%" href="school.html#programs">Explore Programs</a></div>
-    <div class="box"><h3>Industry</h3><p class="muted">Sponsored projects, IP development &amp; Placements</p><a class="btn" style="width:100%" href="partner-with-us.html">Partner With Us</a></div>
-  </div>
-</section>
-
-<section class="ip">
-  <h2>Partners</h2>
-  <div class="track">
-    <div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div><div class="logo-ph">Partner logo</div>
-  </div>
-</section>
-
-<footer class="mfoot">
-  <a class="bl" href="index.html"><div class="lg">Logo</div><div><small>Millennium school of<br>Space Technology And Research</small></div></a>
-  <div class="info" style="margin:16px 0 0"><div style="display:flex;flex-wrap:wrap;align-items:center;gap:0"><span style="padding:8px 14px 8px 0">✉ mstar@iitk.ac.in</span><span style="width:1px;height:18px;background:rgba(255,255,255,.4);flex:none"></span><span style="padding:8px 0 8px 14px">☎ +91 00000 00000</span></div><span style="padding:4px 0">⌖ IIT Kanpur, Kanpur 208016</span></div>
-  <div class="cta" style="margin-top:12px;margin-bottom:0"><a class="p" href="partner-with-us.html">Partner with us</a><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a></div>
-  <div class="acc">
-    <details open><summary class="row"><span>Impact</span><span class="pm"></span></summary><div class="lnks"><a href="impact.html#research-centres">Research Centres</a><a href="impact.html#lab-to-orbit">Lab to Orbit Missions</a><a href="impact.html#publications">Publications</a><a href="impact.html#startups">Innovation &amp; Startups</a><a href="impact.html#data">Data &amp; Open Resources</a></div></details>
-    <details><summary class="row"><span>Community</span><span class="pm"></span></summary><div class="lnks"><a href="community.html#news">News</a><a href="community.html#events">Events</a><a href="community.html#partners">Partnerships &amp; Outreach</a><a href="antariksh-stemporium.html">Antariksh STEMporium</a><a href="partner-with-us.html">Partner With Us</a><a href="https://iitk.ac.in/dora/greaterthanus/" target="_blank" rel="noopener">Give Back</a></div></details>
-    <details><summary class="row"><span>School</span><span class="pm"></span></summary><div class="lnks"><a href="school.html#programs">Academic Programs</a><a href="school.html#people">People</a><a href="https://www.iitk.ac.in/space" target="_blank" rel="noopener">Department of SPASE</a><a href="school.html">About MSTAR</a><a href="partner-with-us.html">Join Us</a></div></details>
-  </div>
-  <div class="bot"><div><div>© YYYY MSTAR, IIT Kanpur.</div><div style="margin-top:4px">All rights reserved.</div><div class="lk" style="margin-top:10px"><a href="404.html">Privacy</a><a href="404.html">Sitemap</a></div></div><div class="up">↑</div></div>
-</footer>
-</div>
-<script src="site.js"></script>
-</body>
+    <script src="assets/js/partials.js"></script>
+    <script src="assets/js/include.js"></script>
+    <script src="assets/js/site.js"></script>
+  </body>
 </html>

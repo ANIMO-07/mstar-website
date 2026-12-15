@@ -1,0 +1,55 @@
+/* ==========================================================================
+   Base: design tokens, reset and the desktop/mobile switch
+   ========================================================================== */
+
+:root {
+  --navy: #0b1b3a;
+  --g50: #f9fafb;
+  --g100: #f3f4f6;
+  --g200: #e5e7eb;
+  --g300: #d1d5db;
+  --g500: #6b7280;
+  --g700: #374151;
+  --g900: #111827;
+
+  /* horizontal page gutter: 32px on small screens, grows so content never exceeds 1200px */
+  --px: max(32px, calc((100% - 1200px) / 2));
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 140px; /* anchor targets land below the sticky desktop header */
+}
+
+body {
+  margin: 0;
+  background: #fff;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive switch
+   Every page contains two complete layouts: .dv (desktop) and .mv (mobile).
+   Exactly one is displayed; the breakpoint lives here and nowhere else.
+   -------------------------------------------------------------------------- */
+.mv {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .dv {
+    display: none;
+  }
+
+  .mv {
+    display: block;
+  }
+
+  html {
+    scroll-padding-top: 70px;
+  }
+}
