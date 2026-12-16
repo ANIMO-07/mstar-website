@@ -53,7 +53,7 @@ window.PARTIALS = {
       <a class="bl" href="index.html">
         <img class="mfoot__logo" src="assets/img/mstar_logo.png" alt="MSTAR" />
         <div>
-          <small>
+          <small style="white-space: nowrap">
             Millennium school of
             <br />
             Space Technology And Research
@@ -82,6 +82,7 @@ window.PARTIALS = {
       <a href="community.html#partners">Partnerships &amp; Outreach</a>
       <a href="antariksh-stemporium.html">Antariksh STEMporium</a>
       <a href="partner-with-us.html">Partner With Us</a>
+      <a href="https://iitk.ac.in/dora/greaterthanus">Give Back</a>
     </div>
     <div class="c">
       <h4>School</h4>
@@ -202,6 +203,7 @@ window.PARTIALS = {
         <a href="community.html#partners">Partnerships &amp; Outreach</a>
         <a href="antariksh-stemporium.html">Antariksh STEMporium</a>
         <a href="partner-with-us.html">Partner With Us</a>
+        <a href="https://iitk.ac.in/dora/greaterthanus">Give Back</a>
           Give Back
         </a>
       </div>
