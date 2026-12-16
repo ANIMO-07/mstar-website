@@ -300,11 +300,6 @@
   border-color: var(--accent);
   color: var(--on-accent);
 }
-.mv .join .btn.sec2 {
-  background: var(--surface);
-  color: var(--g900);
-  border: 2px solid var(--accent);
-}
 /* ==== Partner logos ==== */
 .mv .ip {
   padding: 36px 20px;
