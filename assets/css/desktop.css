@@ -173,9 +173,9 @@
   display: block;
 }
 .dv .brand small {
-  font-size: 14px;
+  font-size: 18px;
   font-weight: 600;
-  color: #a1a1a1;
+  color: #fff;
   line-height: 1.25;
 }
 .dv .nav {
