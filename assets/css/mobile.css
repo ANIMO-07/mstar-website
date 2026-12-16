@@ -63,7 +63,7 @@
 .mv .link {
   font-size: 14px;
   font-weight: 700;
-  color: var(--g900);
+  color: var(--accent);
 }
 .mv .link-accent {
   color: var(--accent);
@@ -235,7 +235,7 @@
   gap: 10px;
 }
 .mv .card .eyebrow {
-  color: var(--accent);
+  color: var(--g500);
   font-family: Archivo, "DM Sans", system-ui, sans-serif;
   font-weight: 700;
 }
@@ -247,7 +247,7 @@
   border-top: 1px solid var(--g200);
 }
 .mv .ev .muted {
-  color: var(--accent);
+  color: var(--g500);
 }
 .mv .ev:last-child {
   border-bottom: 1px solid var(--g200);
