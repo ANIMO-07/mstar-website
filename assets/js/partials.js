@@ -129,9 +129,7 @@ window.PARTIALS = {
       <small>
         Millennium school of
         <br />
-        Space Technology
-        <br />
-        And Research
+        Space Technology And Research
       </small>
     </div>
   </a>
