@@ -46,7 +46,7 @@
 .mv h1 {
   font-size: 32px;
   line-height: 1.15;
-  color: var(--ink);
+  color: var(--g900);
   font-weight: 500;
 }
 .mv h2 {
@@ -100,6 +100,11 @@
   background: transparent;
   color: var(--g900);
   border-color: var(--g900);
+}
+/* link-style actions ("View all", "Explore"): accent like the desktop text links */
+.mv .btn.sec2.btn-link {
+  color: var(--accent);
+  border-color: var(--accent);
 }
 .mv .band.dark h2,
 .mv #conversation-m h2 {
@@ -201,10 +206,10 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--g300);
+  background: var(--g200);
 }
 .mv .dots i:first-child {
-  background: var(--ink);
+  background: var(--g900);
 }
 .mv .arr {
   display: flex;
@@ -213,7 +218,7 @@
 .mv .arr span {
   width: 36px;
   height: 36px;
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -264,7 +269,7 @@
   justify-content: center;
   font-weight: 700;
   font-size: 19px;
-  color: var(--ink);
+  color: var(--g900);
 }
 .mv .date small {
   font-size: 10px;
@@ -395,8 +400,13 @@
   color: var(--g700);
 }
 .mv .chip.live {
-  background: var(--ok-bg);
-  color: var(--ok);
+  background: var(--tint);
+  color: var(--g900);
+}
+/* event type chip: same as the desktop event list */
+.mv .ev .chip {
+  background: var(--tint);
+  color: var(--g900);
 }
 .mv .page-title {
   display: flex;
@@ -411,7 +421,7 @@
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--ink);
+  color: var(--g900);
   margin-bottom: 6px;
 }
 .mv .past {
@@ -427,7 +437,7 @@
 .mv .yr {
   font-size: 13px;
   font-weight: 700;
-  color: var(--ink);
+  color: var(--g900);
   width: 44px;
   flex: none;
 }
@@ -443,7 +453,7 @@
 .mv .stats b {
   display: block;
   font-size: 26px;
-  color: var(--ink);
+  color: var(--g900);
 }
 .mv .stats span {
   font-size: 12px;
@@ -462,18 +472,18 @@
 .mv .pills a {
   flex: none;
   padding: 9px 14px;
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 20px;
   font-size: 13px;
   font-weight: 500;
   background: var(--surface);
 }
 .mv .search-in {
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 20px;
   padding: 12px 16px;
   font-size: 14px;
-  color: var(--g700);
+  color: var(--g500);
   background: var(--surface);
 }
 .mv .band.dark {
@@ -484,8 +494,8 @@
   color: var(--on-dark-muted);
 }
 .mv .band.dark .img {
-  background: #1f2f55;
-  color: #9ca3af;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--g400);
 }
 .mv .btn.light {
   background: #fff;
@@ -505,7 +515,7 @@
   font-weight: 600;
 }
 .mv .field div {
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 6px;
   padding: 13px 14px;
   font-weight: 400;
@@ -583,7 +593,7 @@
 }
 .mv .pc .mail {
   font-size: 13px;
-  color: var(--ink);
+  color: var(--g900);
   font-weight: 500;
   word-break: break-all;
 }
@@ -700,9 +710,8 @@
   left: 0;
   right: 0;
   top: 100%;
-  background: var(--surface);
-  border-bottom: 1px solid var(--g200);
-  box-shadow: 0 12px 24px rgba(11, 27, 58, 0.12);
+  background: var(--navy);
+  box-shadow: 0 12px 24px rgba(11, 27, 58, 0.25);
   padding: 6px 20px 20px;
   display: flex;
   flex-direction: column;
@@ -711,24 +720,26 @@
   padding: 15px 0;
   font-size: 17px;
   font-weight: 600;
-  color: var(--ink);
-  border-top: 1px solid var(--g200);
+  color: #fff;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 .mv .mm .mpanel a:first-child {
   border-top: 0;
 }
 .mv .mm .mpanel .btn {
   margin-top: 8px;
-  color: #fff;
-  border-top: 1px solid var(--blue);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
 }
 .mv .mm .mpanel .sbox {
   margin-top: 12px;
-  border: 1px solid var(--g300);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 20px;
   padding: 12px 16px;
   font-size: 15px;
-  color: var(--g700);
+  color: var(--g400);
+  background: var(--search-bg);
 }
 .mv .mm[open] .menu i:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
@@ -812,4 +823,18 @@
 }
 :root[data-theme="dark"] .mv .theme-toggle__icon--sun {
   display: block;
+}
+
+/* ==== Colour parity with desktop (profile, governance) ==== */
+.mv .tbl .r .eyebrow {
+  color: var(--g500);
+}
+.page-governance .mv #leadership-m .pc .eyebrow {
+  color: var(--g500);
+}
+.page-governance .mv #governing-council-m .pc .eyebrow {
+  color: var(--g900);
+}
+.mv .tbl .r .link {
+  color: var(--g900);
 }

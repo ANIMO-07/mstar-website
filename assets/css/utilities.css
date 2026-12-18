@@ -28,7 +28,7 @@
   border: 1px solid var(--g200) !important;
 }
 .u-border-1-solid-g300 {
-  border: 1px solid var(--g300) !important;
+  border: 1px solid var(--g200) !important;
 }
 
 /* border-bottom */
@@ -38,7 +38,7 @@
 
 /* border-color */
 .bc-ink {
-  border-color: var(--ink) !important;
+  border-color: var(--g900) !important;
 }
 
 /* border-radius */
@@ -73,7 +73,7 @@
 
 /* color */
 .text-ink {
-  color: var(--ink) !important;
+  color: var(--g900) !important;
 }
 .text-g500 {
   color: var(--g500) !important;

@@ -97,8 +97,8 @@
   text-align: center;
 }
 .dv .dark .img {
-  background: #1f2f55;
-  color: #9ca3af;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--g400);
 }
 /* ==== Buttons ==== */
 .dv .btn {
@@ -203,14 +203,14 @@
   font-family: Archivo, "DM Sans", system-ui, sans-serif;
 }
 .dv .search {
-  border: 1px solid #535050;
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 10px;
   padding: 9px 14px;
   font-size: 16px;
   display: flex;
   gap: 8px;
   align-items: center;
-  color: #8e8e8e;
+  color: var(--g400);
   background: var(--search-bg);
   min-width: 180px;
   font-family: Archivo, "DM Sans", system-ui, sans-serif;
@@ -268,7 +268,7 @@
 .dv .hero h1 {
   font-size: 52px;
   line-height: 1.15;
-  color: var(--ink);
+  color: var(--g900);
   margin: 24px 0;
 }
 .dv .ctrl {
@@ -285,10 +285,10 @@
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: var(--g300);
+  background: var(--g200);
 }
 .dv .dots i:first-child {
-  background: var(--ink);
+  background: var(--g900);
 }
 .dv .arr {
   display: flex;
@@ -297,7 +297,7 @@
 .dv .arr span {
   width: 36px;
   height: 36px;
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -308,6 +308,9 @@
   display: flex;
   flex-direction: column;
   gap: 14px;
+}
+.dv .blog .eyebrow {
+  color: var(--g500);
 }
 .dv .card .eyebrow {
   color: var(--g500);
@@ -334,7 +337,7 @@
 }
 .dv .chip.live {
   background: var(--tint);
-  color: var(--ink);
+  color: var(--g900);
 }
 .dv .ic {
   width: 48px;
@@ -356,7 +359,7 @@
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--ink);
+  color: var(--g900);
   margin-bottom: 12px;
 }
 .dv .past {
@@ -390,13 +393,13 @@
   width: 28px;
   font-size: 20px;
   font-weight: 700;
-  color: var(--g300);
+  color: var(--g200);
   flex: none;
 }
 .dv .past .yr {
   width: 56px;
   font-weight: 700;
-  color: var(--ink);
+  color: var(--g900);
   flex: none;
 }
 .dv .avatar {
@@ -414,11 +417,11 @@
 }
 .dv .stat b {
   font-size: 32px;
-  color: var(--ink);
+  color: var(--g900);
   line-height: 1;
 }
 .dv .search-in {
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 6px;
   padding: 12px 16px;
   font-size: 14px;
@@ -452,7 +455,7 @@
   justify-content: center;
   font-weight: 700;
   font-size: 20px;
-  color: var(--ink);
+  color: var(--g900);
 }
 .dv .date small {
   font-size: 10px;
@@ -499,7 +502,7 @@
 }
 .dv .cal .g .cal-event {
   background: var(--tint);
-  color: var(--ink);
+  color: var(--g900);
   font-weight: 600;
 }
 /* ==== Tiles and Join Us ==== */
@@ -592,7 +595,7 @@
 }
 .dv .es .cal .g .cal-event {
   background: var(--tint);
-  color: var(--ink);
+  color: var(--g900);
   font-weight: 600;
 }
 .dv .es .up {
@@ -645,7 +648,7 @@
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.04em;
-  color: var(--ink);
+  color: var(--g900);
   background: var(--tint);
   border-radius: 10px;
   padding: 2px 8px;
@@ -681,7 +684,7 @@
   padding: 9px 18px;
   border-radius: 10px;
   background: #fff;
-  color: #000;
+  color: var(--navy);
   font-weight: 700;
   font-size: 15px;
   white-space: nowrap;
@@ -723,7 +726,7 @@
 .dv .pubr .yr {
   width: 56px;
   font-weight: 700;
-  color: var(--ink);
+  color: var(--g900);
   flex: none;
 }
 .dv .crs {
@@ -815,7 +818,7 @@
 }
 .dv .pc .mail {
   font-size: 14px;
-  color: var(--ink);
+  color: var(--g900);
   font-weight: 500;
   word-break: break-all;
 }
@@ -870,7 +873,7 @@
 }
 .dv .lc a.m {
   font-size: 14px;
-  color: var(--ink);
+  color: var(--g900);
   font-weight: 500;
   margin-top: 4px;
 }
@@ -906,7 +909,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--ink);
+  color: var(--g900);
 }
 /* ==== Partner with us ==== */
 .dv .why {
@@ -923,7 +926,7 @@
   display: block;
   font-size: 44px;
   line-height: 1;
-  color: var(--ink);
+  color: var(--g900);
 }
 .dv .pills {
   display: flex;
@@ -931,7 +934,7 @@
 }
 .dv .pills a {
   padding: 9px 18px;
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 20px;
   font-size: 14px;
   font-weight: 600;
@@ -947,7 +950,7 @@
   display: flex;
   gap: 14px;
   align-items: center;
-  border-bottom: 2px solid var(--ink);
+  border-bottom: 2px solid var(--g900);
   padding-bottom: 14px;
   margin-bottom: 20px;
 }
@@ -1027,7 +1030,7 @@
 .dv .form textarea {
   font: inherit;
   font-size: 14px;
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 6px;
   padding: 11px 14px;
   background: var(--surface);
@@ -1047,7 +1050,7 @@
   display: none;
   grid-column: 1/-1;
   background: var(--tint);
-  color: var(--ink);
+  color: var(--g900);
   padding: 12px 16px;
   border-radius: 6px;
   font-size: 14px;
@@ -1074,7 +1077,7 @@
 .dv .cbtn {
   width: 36px;
   height: 36px;
-  border: 1px solid var(--g300);
+  border: 1px solid var(--g200);
   border-radius: 50%;
   background: var(--surface);
   display: flex;
@@ -1085,9 +1088,9 @@
   color: var(--g700);
 }
 .dv .cbtn:hover {
-  background: var(--ink);
+  background: var(--g900);
   color: var(--surface);
-  border-color: var(--ink);
+  border-color: var(--g900);
 }
 .dv .cdots {
   display: flex;
@@ -1097,10 +1100,10 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--g300);
+  background: var(--g200);
 }
 .dv .cdots i.on {
-  background: var(--ink);
+  background: var(--g900);
 }
 .dv .bks {
   display: flex;

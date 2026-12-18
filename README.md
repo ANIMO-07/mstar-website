@@ -74,8 +74,8 @@ The palette comes from the Figma "Theme 3" export and lives in one place, the `:
 | `--heading`                    | section headings (every `h2`)                                                                                                                            |
 | `--accent`                     | terracotta: "view all" links (`class="link link-accent"`), news categories, event details, carousel controls, Join Us buttons, the Greater Than Us strip |
 | `--g50` / `--g100`             | page background / alternate section background                                                                                                           |
-| `--g200` / `--g300`            | borders and lines                                                                                                                                        |
-| `--g500` / `--g700` / `--g900` | muted text / secondary text / primary text                                                                                                               |
+| `--g200`                       | borders and lines                                                                                                                                        |
+| `--g500` / `--g700` / `--g900` | muted text / secondary text / primary text (`--g900` is the one navy, `#0B1B3A`, same as `--navy`)                                                       |
 
 Fonts are DM Sans (everything) and Archivo (nav "Join Us"/Search and the small category labels),
 loaded from Google Fonts in each page's `<head>`. To re-theme, change the tokens first; only a few
@@ -86,7 +86,7 @@ component rules (dark header, buttons, footer, strip) use colours directly.
 The footer has a light/dark toggle (left of Privacy / Sitemap). The dark theme (Figma "Final Page
 Dark") is only a second set of the same colour variables: `:root[data-theme="dark"]` in
 `assets/css/base.css` overrides the tokens, and components keep using them (cards use `--surface`,
-"navy" text uses `--ink`, and so on). Never hard-code `#fff` for a card or `--navy` for text: use the
+primary text uses `--g900`, and so on). Never hard-code `#fff` for a card or `--navy` for text: use the
 tokens, or the dark theme will miss it.
 
 `assets/js/theme.js` (loaded in `<head>`, so there is no flash) sets `data-theme="dark"` on `<html>`
